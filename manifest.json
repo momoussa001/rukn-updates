@@ -1,17 +1,17 @@
 {
  "schema": 3,
- "generated_at": "2026-12-12T22:06:30Z",
+ "generated_at": "2026-12-12T22:07:20Z",
  "builds": {
   "system": {
-   "version": "1.0.1",
-   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-1.0.1.zip",
-   "sha256": "9830cf50f483efe17096cea97323e2b065d9568a97d62eb42171bbdae4f9ead7",
-   "size": 2708260,
+   "version": "1.0.0",
+   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-1.0.0.zip",
+   "sha256": "562eef5cff5ff1ab3b8d9922767c36858d2f8e35105db2f0dee43eb46f0a4532",
+   "size": 2707913,
    "requires": "6.4",
    "requires_php": "7.4",
    "released_at": "2026-12-12",
-   "upgrade_notice": "تحديث تجريبي 1.0.1",
-   "changelog": "1.0.1 — بناء اختبار دورة التحديث"
+   "upgrade_notice": "إصدار 1.0.0 من نظام ركن",
+   "changelog": "1.0.0"
   },
   "license": {
    "version": "1.0.0",
