@@ -1,12 +1,12 @@
 {
  "schema": 3,
- "generated_at": "2026-12-12T22:22:20Z",
+ "generated_at": "2026-12-12T22:23:28Z",
  "builds": {
   "system": {
-   "version": "1.0.1",
-   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-1.0.1.zip",
-   "sha256": "441f92248d6129629702a56ff62c9457e0a9c163bbf9636ec81b28178d908c79",
-   "size": 2705583,
+   "version": "1.0.0",
+   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-1.0.0.zip",
+   "sha256": "40c2120024b66859a7056c097f1d6ec10bc3fe0c84fbb897feb7cc5f57548bd9",
+   "size": 2705582,
    "requires": "6.4",
    "requires_php": "7.4",
    "released_at": "2026-12-12",
