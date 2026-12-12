@@ -1,6 +1,6 @@
 {
  "schema": 3,
- "generated_at": "2026-12-12T22:33:01Z",
+ "generated_at": "2026-12-12T22:35:42Z",
  "builds": {
   "system": {
    "version": "1.0.0",
@@ -24,19 +24,5 @@
    "upgrade_notice": "إصدار 1.0.0 من بلاجن ترخيص ركن",
    "changelog": "1.0.0"
   }
- },
- "api": {
-  "activation_request": "https://localhost:8460/index.php?rest_route=/rukn/v1/activation-request"
- },
- "build": {
-  "version": "1.0.0",
-  "download_url": "https://momoussa001.github.io/rukn-updates/rukn-1.0.0.zip",
-  "sha256": "494837565cbacaf66b63500574bcb14552cb713f90154f404dcbbf97c65afcd8",
-  "size": 2671197,
-  "requires": "6.4",
-  "requires_php": "7.4",
-  "released_at": "2026-12-12",
-  "upgrade_notice": "إصدار 1.0.0 من نظام ركن",
-  "changelog": "1.0.0"
  }
 }
