@@ -1,17 +1,17 @@
 {
  "schema": 3,
- "generated_at": "2026-12-12T21:59:39Z",
+ "generated_at": "2026-12-12T22:00:55Z",
  "builds": {
   "system": {
-   "version": "1.0.1",
-   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-1.0.1.zip",
-   "sha256": "9830cf50f483efe17096cea97323e2b065d9568a97d62eb42171bbdae4f9ead7",
+   "version": "1.0.2",
+   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-1.0.2.zip",
+   "sha256": "d4f1b4608a1b9ef7b4b3b949e02e98acc686f617ce375630fd98e2865531201d",
    "size": 2708260,
    "requires": "6.4",
    "requires_php": "7.4",
    "released_at": "2026-12-12",
-   "upgrade_notice": "تحديث تجريبي 1.0.1 للتحقق من دورة التحديث",
-   "changelog": "1.0.1 — بناء اختبار دورة التحديث"
+   "upgrade_notice": "تحديث 1.0.2 — إصلاح جلب توقيع المانيفست على القناة الثابتة",
+   "changelog": "1.0.2 — التوقيع بيتجاب من ملف جانبي على نفس المسار لما الاستضافة تتجاهل الـquery string"
   },
   "license": {
    "version": "1.0.0",
