@@ -1,1 +1,42 @@
-{"schema":3,"generated_at":"2026-12-12T21:58:00Z","builds":{"system":{"version":"1.0.0","download_url":"https://momoussa001.github.io/rukn-updates/rukn-1.0.0.zip","sha256":"494837565cbacaf66b63500574bcb14552cb713f90154f404dcbbf97c65afcd8","size":2671197,"requires":"6.4","requires_php":"7.4","released_at":"2026-12-12","upgrade_notice":"إصدار 1.0.0 من نظام ركن","changelog":"1.0.0"},"license":{"version":"1.0.0","download_url":"https://momoussa001.github.io/rukn-updates/rukn-license-1.0.0.zip","sha256":"58c4d966bc63e7c8f3fef0092856294caa108fb0849cca312787860958099653","size":139755,"requires":"6.4","requires_php":"7.4","released_at":"2026-12-12","upgrade_notice":"إصدار 1.0.0 من بلاجن ترخيص ركن","changelog":"1.0.0"}},"api":{"activation_request":"https://localhost:8460/index.php?rest_route=/rukn/v1/activation-request"},"build":{"version":"1.0.0","download_url":"https://momoussa001.github.io/rukn-updates/rukn-1.0.0.zip","sha256":"494837565cbacaf66b63500574bcb14552cb713f90154f404dcbbf97c65afcd8","size":2671197,"requires":"6.4","requires_php":"7.4","released_at":"2026-12-12","upgrade_notice":"إصدار 1.0.0 من نظام ركن","changelog":"1.0.0"}}
+{
+ "schema": 3,
+ "generated_at": "2026-12-12T21:58:25Z",
+ "builds": {
+  "system": {
+   "version": "1.0.1",
+   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-1.0.1.zip",
+   "sha256": "9495d8b83785349783ce6d8366dd5004b466c602b924ef1dbb86fde13903d5be",
+   "size": 2708048,
+   "requires": "6.4",
+   "requires_php": "7.4",
+   "released_at": "2026-12-12",
+   "upgrade_notice": "تحديث تجريبي 1.0.1 للتحقق من دورة التحديث",
+   "changelog": "1.0.1 — بناء اختبار دورة التحديث"
+  },
+  "license": {
+   "version": "1.0.0",
+   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-license-1.0.0.zip",
+   "sha256": "58c4d966bc63e7c8f3fef0092856294caa108fb0849cca312787860958099653",
+   "size": 139755,
+   "requires": "6.4",
+   "requires_php": "7.4",
+   "released_at": "2026-12-12",
+   "upgrade_notice": "إصدار 1.0.0 من بلاجن ترخيص ركن",
+   "changelog": "1.0.0"
+  }
+ },
+ "api": {
+  "activation_request": "https://localhost:8460/index.php?rest_route=/rukn/v1/activation-request"
+ },
+ "build": {
+  "version": "1.0.0",
+  "download_url": "https://momoussa001.github.io/rukn-updates/rukn-1.0.0.zip",
+  "sha256": "494837565cbacaf66b63500574bcb14552cb713f90154f404dcbbf97c65afcd8",
+  "size": 2671197,
+  "requires": "6.4",
+  "requires_php": "7.4",
+  "released_at": "2026-12-12",
+  "upgrade_notice": "إصدار 1.0.0 من نظام ركن",
+  "changelog": "1.0.0"
+ }
+}
