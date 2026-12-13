@@ -1,28 +1,28 @@
 {
   "schema": 3,
-  "generated_at": "2026-12-13T18:05:08Z",
+  "generated_at": "2026-12-13T18:21:01Z",
   "builds": {
     "system": {
-      "version": "1.0.2",
-      "download_url": "https://momoussa001.github.io/rukn-updates/rukn-1.0.2.zip",
-      "sha256": "6b8c6dfe9fdee172ea341e053fa42dcd543c9f101de069aa512ccbb1cbbce4ef",
-      "size": 2682126,
+      "version": "1.0.3",
+      "download_url": "https://momoussa001.github.io/rukn-updates/rukn-1.0.3.zip",
+      "sha256": "ea8e2936b7467804f7bbd0fab77513260543bcc1c403e9efca0c337ab12ece1d",
+      "size": 2682206,
       "requires": "6.4",
       "requires_php": "7.4",
       "released_at": "2026-12-13",
-      "upgrade_notice": "إعداد المالك بعد التفعيل، وتصحيح الاتجاه، وتأكيد نقل القناة.",
-      "changelog": "1.0.2: مدخل إعداد للمالك، توافق RTL/LTR، وتأكيد فعلي وموقّع بعد تبنّي القناة الجديدة."
+      "upgrade_notice": "إعداد التوقيع مرة واحدة على مركز موثوق.",
+      "changelog": "1.0.3: إعداد مركز التراخيص عبر تخزين سر التوقيع محليًا بشكل مشفّر، ونقل اختياري من التخزين القديم دون تعديل الملف الأصلي."
     },
     "license": {
-      "version": "1.0.2",
-      "download_url": "https://momoussa001.github.io/rukn-updates/rukn-license-1.0.2.zip",
-      "sha256": "6d66ddb0a78f245c3a1d2e26cf04c6923c5ea3feb68a8ac2bbcf7d9393c8547b",
-      "size": 180615,
+      "version": "1.0.3",
+      "download_url": "https://momoussa001.github.io/rukn-updates/rukn-license-1.0.3.zip",
+      "sha256": "e9fe7439b7f4acd9f504364fd014882ceb27b4fe28596de38c90bb70579ff606",
+      "size": 183359,
       "requires": "6.4",
       "requires_php": "7.4",
       "released_at": "2026-12-13",
-      "upgrade_notice": "إعداد المالك بعد التفعيل، وتصحيح الاتجاه، وتأكيد نقل القناة.",
-      "changelog": "1.0.2: مدخل إعداد للمالك، توافق RTL/LTR، وتأكيد فعلي وموقّع بعد تبنّي القناة الجديدة."
+      "upgrade_notice": "إعداد التوقيع مرة واحدة على مركز موثوق.",
+      "changelog": "1.0.3: إعداد مركز التراخيص عبر تخزين سر التوقيع محليًا بشكل مشفّر، ونقل اختياري من التخزين القديم دون تعديل الملف الأصلي."
     }
   }
 }
