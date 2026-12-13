@@ -1,28 +1,28 @@
 {
   "schema": 3,
-  "generated_at": "2026-12-13T17:53:27Z",
+  "generated_at": "2026-12-13T18:01:03Z",
   "builds": {
     "system": {
-      "version": "1.0.1",
-      "download_url": "https://momoussa001.github.io/rukn-updates/rukn-1.0.1.zip",
-      "sha256": "a0c83aa3f40c3bd178b48f2f7990abf2109c276fde4cfdd6b1778b6606b0c66a",
-      "size": 2681581,
+      "version": "1.0.2",
+      "download_url": "https://momoussa001.github.io/rukn-updates/rukn-1.0.2.zip",
+      "sha256": "6b8c6dfe9fdee172ea341e053fa42dcd543c9f101de069aa512ccbb1cbbce4ef",
+      "size": 2682126,
       "requires": "6.4",
       "requires_php": "7.4",
       "released_at": "2026-12-13",
-      "upgrade_notice": "تأكيد نقل القناة بعد تحقق العميل من المانيفست الموقّع.",
-      "changelog": "1.0.1: يفصل إعلان القناة عن تأكيد العميل. لا تُزال القناة القديمة من الإعدادات قبل تأكيد كل ترخيص سارٍ."
+      "upgrade_notice": "إعداد المالك بعد التفعيل، وتصحيح الاتجاه، وتأكيد نقل القناة.",
+      "changelog": "1.0.2: مدخل إعداد للمالك، توافق RTL/LTR، وتأكيد فعلي وموقّع بعد تبنّي القناة الجديدة."
     },
     "license": {
-      "version": "1.0.1",
-      "download_url": "https://momoussa001.github.io/rukn-updates/rukn-license-1.0.1.zip",
-      "sha256": "46d3a1d0fa296e051139e35c197e5ba59f5020e9790cc652de6c45128f221aa8",
-      "size": 179361,
+      "version": "1.0.2",
+      "download_url": "https://momoussa001.github.io/rukn-updates/rukn-license-1.0.2.zip",
+      "sha256": "6d66ddb0a78f245c3a1d2e26cf04c6923c5ea3feb68a8ac2bbcf7d9393c8547b",
+      "size": 180615,
       "requires": "6.4",
       "requires_php": "7.4",
       "released_at": "2026-12-13",
-      "upgrade_notice": "تأكيد نقل القناة بعد تحقق العميل من المانيفست الموقّع.",
-      "changelog": "1.0.1: يفصل إعلان القناة عن تأكيد العميل. لا تُزال القناة القديمة من الإعدادات قبل تأكيد كل ترخيص سارٍ."
+      "upgrade_notice": "إعداد المالك بعد التفعيل، وتصحيح الاتجاه، وتأكيد نقل القناة.",
+      "changelog": "1.0.2: مدخل إعداد للمالك، توافق RTL/LTR، وتأكيد فعلي وموقّع بعد تبنّي القناة الجديدة."
     }
   }
 }
