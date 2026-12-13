@@ -1,28 +1,28 @@
 {
- "schema": 3,
- "generated_at": "2026-12-13T09:24:44Z",
- "builds": {
-  "system": {
-   "version": "1.0.0",
-   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-1.0.0.zip",
-   "sha256": "3d16222720f67194aedafd02f6aeb47e7d757719a2bec4cc608aa057b9def2e7",
-   "size": 2716940,
-   "requires": "6.4",
-   "requires_php": "7.4",
-   "released_at": "2026-12-12",
-   "upgrade_notice": "إصدار 1.0.0 من نظام ركن",
-   "changelog": "1.0.0"
-  },
-  "license": {
-   "version": "1.0.0",
-   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-license-1.0.0.zip",
-   "sha256": "380415d96c981285e3bb27f6122ab1f381f8e94a475cadaa1c5dd9056239a5f3",
-   "size": 173114,
-   "requires": "6.4",
-   "requires_php": "7.4",
-   "released_at": "2026-12-12",
-   "upgrade_notice": "إصدار 1.0.0 من بلاجن ترخيص ركن",
-   "changelog": "1.0.0"
+  "schema": 3,
+  "generated_at": "2026-12-13T17:08:54Z",
+  "builds": {
+    "system": {
+      "version": "1.0.0",
+      "download_url": "https://momoussa001.github.io/rukn-updates/rukn-1.0.0.zip",
+      "sha256": "1cfa51e8b09bc3ac8ceeaa2464f72a296dd96d861ba7240a7ef1e3981283714e",
+      "size": 2680384,
+      "requires": "6.4",
+      "requires_php": "7.4",
+      "released_at": "2026-12-12",
+      "upgrade_notice": "إصدار 1.0.0 من نظام ركن",
+      "changelog": "1.0.0"
+    },
+    "license": {
+      "version": "1.0.0",
+      "download_url": "https://momoussa001.github.io/rukn-updates/rukn-license-1.0.0.zip",
+      "sha256": "272e0441357fb5e4f58ae91679d0db65e5a0b52d50ceba6088a22d6fac4a771d",
+      "size": 172700,
+      "requires": "6.4",
+      "requires_php": "7.4",
+      "released_at": "2026-12-12",
+      "upgrade_notice": "إصدار 1.0.0 من بلاجن ترخيص ركن",
+      "changelog": "1.0.0"
+    }
   }
- }
 }
