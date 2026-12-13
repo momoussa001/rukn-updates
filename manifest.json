@@ -1,28 +1,28 @@
 {
   "schema": 3,
-  "generated_at": "2026-12-13T17:24:38Z",
+  "generated_at": "2026-12-13T17:53:27Z",
   "builds": {
     "system": {
-      "version": "1.0.0",
-      "download_url": "https://momoussa001.github.io/rukn-updates/rukn-1.0.0.zip",
-      "sha256": "f6de9d96f60f38bd60c2340c55d7030a71eb6cfea50686a80fa91e934f7c6ff0",
-      "size": 2680444,
+      "version": "1.0.1",
+      "download_url": "https://momoussa001.github.io/rukn-updates/rukn-1.0.1.zip",
+      "sha256": "a0c83aa3f40c3bd178b48f2f7990abf2109c276fde4cfdd6b1778b6606b0c66a",
+      "size": 2681581,
       "requires": "6.4",
       "requires_php": "7.4",
-      "released_at": "2026-12-12",
-      "upgrade_notice": "إصدار 1.0.0 من نظام ركن",
-      "changelog": "1.0.0"
+      "released_at": "2026-12-13",
+      "upgrade_notice": "تأكيد نقل القناة بعد تحقق العميل من المانيفست الموقّع.",
+      "changelog": "1.0.1: يفصل إعلان القناة عن تأكيد العميل. لا تُزال القناة القديمة من الإعدادات قبل تأكيد كل ترخيص سارٍ."
     },
     "license": {
-      "version": "1.0.0",
-      "download_url": "https://momoussa001.github.io/rukn-updates/rukn-license-1.0.0.zip",
-      "sha256": "1855b0f7c5a8bade7d81ba2081444f1358a9c5f60d83e2d31e2102bb4bcc2060",
-      "size": 178185,
+      "version": "1.0.1",
+      "download_url": "https://momoussa001.github.io/rukn-updates/rukn-license-1.0.1.zip",
+      "sha256": "46d3a1d0fa296e051139e35c197e5ba59f5020e9790cc652de6c45128f221aa8",
+      "size": 179361,
       "requires": "6.4",
       "requires_php": "7.4",
-      "released_at": "2026-12-12",
-      "upgrade_notice": "إصدار 1.0.0 من بلاجن ترخيص ركن",
-      "changelog": "1.0.0"
+      "released_at": "2026-12-13",
+      "upgrade_notice": "تأكيد نقل القناة بعد تحقق العميل من المانيفست الموقّع.",
+      "changelog": "1.0.1: يفصل إعلان القناة عن تأكيد العميل. لا تُزال القناة القديمة من الإعدادات قبل تأكيد كل ترخيص سارٍ."
     }
   }
 }
