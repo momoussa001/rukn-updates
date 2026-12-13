@@ -16,8 +16,8 @@
   "license": {
    "version": "1.0.0",
    "download_url": "https://momoussa001.github.io/rukn-updates/rukn-license-1.0.0.zip",
-   "sha256": "fc5e50bdb054a5604ecad08241fa5cf3e1158c5cd37ef720bd6a0d358a44991b",
-   "size": 147128,
+   "sha256": "7ac2225d0f274018395eec052b2046b0690aa5553a20d587bbeb15b24f578bdc",
+   "size": 147099,
    "requires": "6.4",
    "requires_php": "7.4",
    "released_at": "2026-12-12",
