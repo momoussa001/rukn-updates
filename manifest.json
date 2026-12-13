@@ -1,12 +1,12 @@
 {
   "schema": 3,
-  "generated_at": "2026-12-13T17:08:54Z",
+  "generated_at": "2026-12-13T17:14:42Z",
   "builds": {
     "system": {
       "version": "1.0.0",
       "download_url": "https://momoussa001.github.io/rukn-updates/rukn-1.0.0.zip",
-      "sha256": "1cfa51e8b09bc3ac8ceeaa2464f72a296dd96d861ba7240a7ef1e3981283714e",
-      "size": 2680384,
+      "sha256": "f6de9d96f60f38bd60c2340c55d7030a71eb6cfea50686a80fa91e934f7c6ff0",
+      "size": 2680444,
       "requires": "6.4",
       "requires_php": "7.4",
       "released_at": "2026-12-12",
@@ -16,8 +16,8 @@
     "license": {
       "version": "1.0.0",
       "download_url": "https://momoussa001.github.io/rukn-updates/rukn-license-1.0.0.zip",
-      "sha256": "272e0441357fb5e4f58ae91679d0db65e5a0b52d50ceba6088a22d6fac4a771d",
-      "size": 172700,
+      "sha256": "57d3193d6062ea4939278b2807e6a2bbd50b818f8b9463402cf784f531f38743",
+      "size": 172804,
       "requires": "6.4",
       "requires_php": "7.4",
       "released_at": "2026-12-12",
