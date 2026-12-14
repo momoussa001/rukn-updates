@@ -1,28 +1,28 @@
 {
   "schema": 3,
-  "generated_at": "2026-12-14T16:48:57Z",
+  "generated_at": "2026-12-14T16:51:19Z",
   "builds": {
     "system": {
-      "version": "1.0.17",
-      "download_url": "https://momoussa001.github.io/rukn-updates/rukn-1.0.17.zip",
-      "sha256": "a7989b45c53f466274f7b332dba0c65c1d1fcd9ee88f619aaeaeb38d85a388a3",
-      "size": 3164915,
+      "version": "1.0.18",
+      "download_url": "https://momoussa001.github.io/rukn-updates/rukn-1.0.18.zip",
+      "sha256": "4c9d4b9ca3066324f368ecfb3a944728f9b7ab536c0eb3d7f696653a6f920fd3",
+      "size": 3165120,
       "requires": "6.4",
       "requires_php": "7.4",
       "released_at": "2026-12-14",
-      "upgrade_notice": "١.٠.١٧: كتالوج الترجمة اتبنى من الكود، وصياغة الإصدار من شيت، وجمع المشاكل.",
-      "changelog": "1.0.17: كتالوج الإنجليزية اتبنى من الكود بـwp i18n make-pot (3364 مدخل، مدخلين جمع)، واتدمج بـupdate-po --purge فاتشال 1187 مدخل قديم، والـ.mo اتبنى بـmake-mo واتأكد إنه بيتحمّل فعلًا، وعنوان «إصدار شهادات من شيت» بقى «Issue certificates from a sheet» بدل «was issued»، ورأس مشاكل النسخ الاحتياطي بقى بجمع صحيح (1 problem / 2 problems) عبر _n، ورابط «رجوع» في تفاصيل الجهة كان ناقص علامة <a> فاتصلح."
+      "upgrade_notice": "١.٠.١٨: رسائل الخطأ الداخلية اتشالت من صفوف حالة النسخ، والترجمة اتبنت من الكود.",
+      "changelog": "1.0.18: رسائل الخطأ الداخلية (PHP mail وغيرها) مبقيتش تظهر في صفوف حالة النسخ الاحتياطي وبتتسجل في سجل النظام، وقوالب الترجمة اتولّدت من الكود بـwp i18n make-pot واتدمجت بـupdate-po --purge (3364 مدخل، صفر قديم، صفر غير مترجم)، وعنوان «إصدار شهادات من شيت» بقى «Issue certificates from a sheet»، ورأس مشاكل النسخ بقى بجمع صحيح عبر _n، ورابط «رجوع» في تفاصيل الجهة اتصلح."
     },
     "license": {
-      "version": "1.0.17",
-      "download_url": "https://momoussa001.github.io/rukn-updates/rukn-license-1.0.17.zip",
-      "sha256": "3f71ca36ebd3aab7bab104ab9abf05c595da48dcba4e3a6b10afc6bf1cde570f",
+      "version": "1.0.18",
+      "download_url": "https://momoussa001.github.io/rukn-updates/rukn-license-1.0.18.zip",
+      "sha256": "a2689baed2e49b0137d6a1c81bd4539eecc3fea86b1fabd5e1389848eee70ce2",
       "size": 644886,
       "requires": "6.4",
       "requires_php": "7.4",
       "released_at": "2026-12-14",
-      "upgrade_notice": "١.٠.١٧: كتالوج الترجمة اتبنى من الكود، وصياغة الإصدار من شيت، وجمع المشاكل.",
-      "changelog": "1.0.17: كتالوج الإنجليزية اتبنى من الكود بـwp i18n make-pot (3364 مدخل، مدخلين جمع)، واتدمج بـupdate-po --purge فاتشال 1187 مدخل قديم، والـ.mo اتبنى بـmake-mo واتأكد إنه بيتحمّل فعلًا، وعنوان «إصدار شهادات من شيت» بقى «Issue certificates from a sheet» بدل «was issued»، ورأس مشاكل النسخ الاحتياطي بقى بجمع صحيح (1 problem / 2 problems) عبر _n، ورابط «رجوع» في تفاصيل الجهة كان ناقص علامة <a> فاتصلح."
+      "upgrade_notice": "١.٠.١٨: رسائل الخطأ الداخلية اتشالت من صفوف حالة النسخ، والترجمة اتبنت من الكود.",
+      "changelog": "1.0.18: رسائل الخطأ الداخلية (PHP mail وغيرها) مبقيتش تظهر في صفوف حالة النسخ الاحتياطي وبتتسجل في سجل النظام، وقوالب الترجمة اتولّدت من الكود بـwp i18n make-pot واتدمجت بـupdate-po --purge (3364 مدخل، صفر قديم، صفر غير مترجم)، وعنوان «إصدار شهادات من شيت» بقى «Issue certificates from a sheet»، ورأس مشاكل النسخ بقى بجمع صحيح عبر _n، ورابط «رجوع» في تفاصيل الجهة اتصلح."
     }
   }
 }
