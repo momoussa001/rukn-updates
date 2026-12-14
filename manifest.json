@@ -1,28 +1,28 @@
 {
   "schema": 3,
-  "generated_at": "2026-12-14T15:30:21Z",
+  "generated_at": "2026-12-14T16:02:42Z",
   "builds": {
     "system": {
-      "version": "1.0.11",
-      "download_url": "https://momoussa001.github.io/rukn-updates/rukn-1.0.11.zip",
-      "sha256": "2a4ef6c4adbfa4038d7518bd741ce630b679a1c93c12a1bdae629226cfb7b7cd",
-      "size": 3213302,
+      "version": "1.0.12",
+      "download_url": "https://momoussa001.github.io/rukn-updates/rukn-1.0.12.zip",
+      "sha256": "4f8f4701c3258cbe21908818dc13074d2e4754dcbb91d004e3f695e4718ba6e2",
+      "size": 3213582,
       "requires": "6.4",
       "requires_php": "7.4",
       "released_at": "2026-12-14",
-      "upgrade_notice": "١.٠.١١: جداول الموبايل، وترجمة أسماء الأدوار والنصوص المحفوظة.",
-      "changelog": "1.0.11: جداول الموبايل بقت بتمرر أفقيًا بدل ما الأعمدة تتقص (كان overflow:hidden على الغلاف)؛ أسماء الأدوار والنصوص المحفوظة بتترجم بلغة الواجهة؛ نصوص النسخ والسجل بتتولد بلغة الواجهة وقت الحدث؛ مع إصلاحات 1.0.7-1.0.10."
+      "upgrade_notice": "١.٠.١٢: معايير ووردبريس وجودل — كود نظيف، وصولية كاملة، وأداء 97-100.",
+      "changelog": "1.0.12: التزام بمعايير ووردبريس وجوجل — PHPCS WordPress-Extra صفر أخطاء وتحذيرات في البلاجنين، توافق PHP 7.4-8.3، دمج نصوص متجاورة، تعليقات مترجمين، علامة <main> لصفحة التحقق (WCAG)، Lighthouse 97-100 على الشاشات العامة، تباين ألوان سليم على 6 شاشات."
     },
     "license": {
-      "version": "1.0.11",
-      "download_url": "https://momoussa001.github.io/rukn-updates/rukn-license-1.0.11.zip",
-      "sha256": "c1f97d85495fc64636cddab5faabf7c92717a9b55d1094bce5bdd7f78f212eeb",
-      "size": 644845,
+      "version": "1.0.12",
+      "download_url": "https://momoussa001.github.io/rukn-updates/rukn-license-1.0.12.zip",
+      "sha256": "229cd32b3776b4db436cd4bdf6713a16cb285c45ae377d4dc9bd423ac1e62689",
+      "size": 644886,
       "requires": "6.4",
       "requires_php": "7.4",
       "released_at": "2026-12-14",
-      "upgrade_notice": "١.٠.١١: جداول الموبايل، وترجمة أسماء الأدوار والنصوص المحفوظة.",
-      "changelog": "1.0.11: جداول الموبايل بقت بتمرر أفقيًا بدل ما الأعمدة تتقص (كان overflow:hidden على الغلاف)؛ أسماء الأدوار والنصوص المحفوظة بتترجم بلغة الواجهة؛ نصوص النسخ والسجل بتتولد بلغة الواجهة وقت الحدث؛ مع إصلاحات 1.0.7-1.0.10."
+      "upgrade_notice": "١.٠.١٢: معايير ووردبريس وجودل — كود نظيف، وصولية كاملة، وأداء 97-100.",
+      "changelog": "1.0.12: التزام بمعايير ووردبريس وجوجل — PHPCS WordPress-Extra صفر أخطاء وتحذيرات في البلاجنين، توافق PHP 7.4-8.3، دمج نصوص متجاورة، تعليقات مترجمين، علامة <main> لصفحة التحقق (WCAG)، Lighthouse 97-100 على الشاشات العامة، تباين ألوان سليم على 6 شاشات."
     }
   }
 }
