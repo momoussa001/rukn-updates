@@ -1,28 +1,28 @@
 {
   "schema": 3,
-  "generated_at": "2026-12-14T16:27:18Z",
+  "generated_at": "2026-12-14T16:48:57Z",
   "builds": {
     "system": {
-      "version": "1.0.16",
-      "download_url": "https://momoussa001.github.io/rukn-updates/rukn-1.0.16.zip",
-      "sha256": "f5c6fb9e716eab63b38cd31301a19c2c67dabcf6947a3ff7e1b41153ca1c8e32",
-      "size": 3215144,
+      "version": "1.0.17",
+      "download_url": "https://momoussa001.github.io/rukn-updates/rukn-1.0.17.zip",
+      "sha256": "a7989b45c53f466274f7b332dba0c65c1d1fcd9ee88f619aaeaeb38d85a388a3",
+      "size": 3164915,
       "requires": "6.4",
       "requires_php": "7.4",
       "released_at": "2026-12-14",
-      "upgrade_notice": "١.٠.١٦: جمع الأيام، عنوان الإصدار من شيت، ورسائل النسخ الاحتياطي.",
-      "changelog": "1.0.16: عدّاد الأيام في التقارير بقى بجمع صحيح (%s day / %s days)، وعدّاد أيام الترخيص في شاشة التفعيل بقى فيه مسافة بين الرقم والكلمة، ورسائل الخطأ الداخلية (زي PHP mail) مبقيتش تظهر للمستخدم في شاشة حالة النسخ الاحتياطي وبتروح للسجل، ورأس قائمة مشاكل النسخ بقى بيبدأ بالرقم بدل صياغة مكسورة."
+      "upgrade_notice": "١.٠.١٧: كتالوج الترجمة اتبنى من الكود، وصياغة الإصدار من شيت، وجمع المشاكل.",
+      "changelog": "1.0.17: كتالوج الإنجليزية اتبنى من الكود بـwp i18n make-pot (3364 مدخل، مدخلين جمع)، واتدمج بـupdate-po --purge فاتشال 1187 مدخل قديم، والـ.mo اتبنى بـmake-mo واتأكد إنه بيتحمّل فعلًا، وعنوان «إصدار شهادات من شيت» بقى «Issue certificates from a sheet» بدل «was issued»، ورأس مشاكل النسخ الاحتياطي بقى بجمع صحيح (1 problem / 2 problems) عبر _n، ورابط «رجوع» في تفاصيل الجهة كان ناقص علامة <a> فاتصلح."
     },
     "license": {
-      "version": "1.0.16",
-      "download_url": "https://momoussa001.github.io/rukn-updates/rukn-license-1.0.16.zip",
-      "sha256": "3d368c33d88b4c7fa904a24095bcd84f0869f680af07964ccc32d6a401c34b75",
+      "version": "1.0.17",
+      "download_url": "https://momoussa001.github.io/rukn-updates/rukn-license-1.0.17.zip",
+      "sha256": "3f71ca36ebd3aab7bab104ab9abf05c595da48dcba4e3a6b10afc6bf1cde570f",
       "size": 644886,
       "requires": "6.4",
       "requires_php": "7.4",
       "released_at": "2026-12-14",
-      "upgrade_notice": "١.٠.١٦: جمع الأيام، عنوان الإصدار من شيت، ورسائل النسخ الاحتياطي.",
-      "changelog": "1.0.16: عدّاد الأيام في التقارير بقى بجمع صحيح (%s day / %s days)، وعدّاد أيام الترخيص في شاشة التفعيل بقى فيه مسافة بين الرقم والكلمة، ورسائل الخطأ الداخلية (زي PHP mail) مبقيتش تظهر للمستخدم في شاشة حالة النسخ الاحتياطي وبتروح للسجل، ورأس قائمة مشاكل النسخ بقى بيبدأ بالرقم بدل صياغة مكسورة."
+      "upgrade_notice": "١.٠.١٧: كتالوج الترجمة اتبنى من الكود، وصياغة الإصدار من شيت، وجمع المشاكل.",
+      "changelog": "1.0.17: كتالوج الإنجليزية اتبنى من الكود بـwp i18n make-pot (3364 مدخل، مدخلين جمع)، واتدمج بـupdate-po --purge فاتشال 1187 مدخل قديم، والـ.mo اتبنى بـmake-mo واتأكد إنه بيتحمّل فعلًا، وعنوان «إصدار شهادات من شيت» بقى «Issue certificates from a sheet» بدل «was issued»، ورأس مشاكل النسخ الاحتياطي بقى بجمع صحيح (1 problem / 2 problems) عبر _n، ورابط «رجوع» في تفاصيل الجهة كان ناقص علامة <a> فاتصلح."
     }
   }
 }
