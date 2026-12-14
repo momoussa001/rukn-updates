@@ -1,28 +1,28 @@
 {
   "schema": 3,
-  "generated_at": "2026-12-14T16:53:19Z",
+  "generated_at": "2026-12-14T17:39:23Z",
   "builds": {
     "system": {
-      "version": "1.0.19",
-      "download_url": "https://momoussa001.github.io/rukn-updates/rukn-1.0.19.zip",
-      "sha256": "df9cf5cb5a40677a04ddefcb889344195c4646da7afac484656967429d43c3ce",
-      "size": 3165211,
+      "version": "1.0.20",
+      "download_url": "https://momoussa001.github.io/rukn-updates/rukn-1.0.20.zip",
+      "sha256": "c156acdf0e9fedb8b07e9f0febec9d06a1d089b1073da26055cf5c4ba1303687",
+      "size": 3162851,
       "requires": "6.4",
       "requires_php": "7.4",
       "released_at": "2026-12-14",
-      "upgrade_notice": "١.٠.١٩: جمع الأيام بالعربي، رسائل الخطأ الداخلية، وترجمة مبنية من الكود.",
-      "changelog": "1.0.19: جمع الأيام بقى مترجم بالعربي («0 يوم») بدل ما النص الإنجليزي يتسرّب في الواجهة العربية، ورسائل الخطأ الداخلية (PHP mail وغيرها) اتشالت من صفوف حالة النسخ وبتروح لسجل النظام، وقوالب الترجمة اتولّدت من الكود بـwp i18n make-pot واتدمجت بـupdate-po --purge (3364 مدخل، صفر قديم، صفر غير مترجم)، وعنوان «إصدار شهادات من شيت» بقى «Issue certificates from a sheet»، ورأس مشاكل النسخ بقى بجمع صحيح عبر _n، ورابط «رجوع» في تفاصيل الجهة اتصلح."
+      "upgrade_notice": "١.٠.٢٠: HTML خرج من نصوص الترجمة في 16 موضع، والكتالوج اتبنى من الكود.",
+      "changelog": "1.0.20: الـHTML خرج من نصوص الترجمة في 16 موضع (الهيدر، شريط الرأس، القائمة الجانبية، زر الجولة، حبات حالة الترخيص، شروط EULA، وسوم PWA، الترقيم)، والنص الإنساني بس بقى جوه __()، والكتالوج اتبنى من الكود بـwp i18n make-pot + update-po --purge + make-mo (3357 مدخل، صفر msgid فيه HTML، صفر غير مترجم)، ووسم apple-mobile-web-app-title بقى بيظهر فعلًا في رأس لوحة التحكم بعد ما كان wp_kses_post بيشيله."
     },
     "license": {
-      "version": "1.0.19",
-      "download_url": "https://momoussa001.github.io/rukn-updates/rukn-license-1.0.19.zip",
-      "sha256": "1ffeab250dda6b83075c9baf2730794e33a588fcbb810dda810672b76edf7c8c",
+      "version": "1.0.20",
+      "download_url": "https://momoussa001.github.io/rukn-updates/rukn-license-1.0.20.zip",
+      "sha256": "eafab24e74c6f548292bb91fbabebd7acbb6cd422efbaca997139b18065a8ff7",
       "size": 644886,
       "requires": "6.4",
       "requires_php": "7.4",
       "released_at": "2026-12-14",
-      "upgrade_notice": "١.٠.١٩: جمع الأيام بالعربي، رسائل الخطأ الداخلية، وترجمة مبنية من الكود.",
-      "changelog": "1.0.19: جمع الأيام بقى مترجم بالعربي («0 يوم») بدل ما النص الإنجليزي يتسرّب في الواجهة العربية، ورسائل الخطأ الداخلية (PHP mail وغيرها) اتشالت من صفوف حالة النسخ وبتروح لسجل النظام، وقوالب الترجمة اتولّدت من الكود بـwp i18n make-pot واتدمجت بـupdate-po --purge (3364 مدخل، صفر قديم، صفر غير مترجم)، وعنوان «إصدار شهادات من شيت» بقى «Issue certificates from a sheet»، ورأس مشاكل النسخ بقى بجمع صحيح عبر _n، ورابط «رجوع» في تفاصيل الجهة اتصلح."
+      "upgrade_notice": "١.٠.٢٠: HTML خرج من نصوص الترجمة في 16 موضع، والكتالوج اتبنى من الكود.",
+      "changelog": "1.0.20: الـHTML خرج من نصوص الترجمة في 16 موضع (الهيدر، شريط الرأس، القائمة الجانبية، زر الجولة، حبات حالة الترخيص، شروط EULA، وسوم PWA، الترقيم)، والنص الإنساني بس بقى جوه __()، والكتالوج اتبنى من الكود بـwp i18n make-pot + update-po --purge + make-mo (3357 مدخل، صفر msgid فيه HTML، صفر غير مترجم)، ووسم apple-mobile-web-app-title بقى بيظهر فعلًا في رأس لوحة التحكم بعد ما كان wp_kses_post بيشيله."
     }
   }
 }
