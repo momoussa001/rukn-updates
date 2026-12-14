@@ -1,28 +1,28 @@
 {
   "schema": 3,
-  "generated_at": "2026-12-14T15:11:42Z",
+  "generated_at": "2026-12-14T15:16:40Z",
   "builds": {
     "system": {
-      "version": "1.0.9",
-      "download_url": "https://momoussa001.github.io/rukn-updates/rukn-1.0.9.zip",
-      "sha256": "e2d3ede52c80a0bc96192cbbe5cc0592b8f0444e921567c1e392f6d52f9448e9",
-      "size": 3211932,
+      "version": "1.0.10",
+      "download_url": "https://momoussa001.github.io/rukn-updates/rukn-1.0.10.zip",
+      "sha256": "e5b542450ff2289eb37f3aff42523a746b4cc60f7e3bad57fdd0baca9a8d5e74",
+      "size": 3212453,
       "requires": "6.4",
       "requires_php": "7.4",
       "released_at": "2026-12-14",
-      "upgrade_notice": "١.٠.٩: حقول تخصيص الواجهة رجعت تشتغل (كانت بتظهر كنص HTML).",
-      "changelog": "1.0.9: إصلاح شاشتي تخصيص الواجهة — 14 حقل إدخال (لوجو/خلفية/ألوان/صور/مفاتيح) كانت بتظهر كنص HTML خام ومش موجودة كحقول؛ مع إصلاحات 1.0.7 و1.0.8."
+      "upgrade_notice": "١.٠.١٠: القائمة المنسدلة ومفاتيح الإظهار وحقل الإيميل اتصلحوا.",
+      "changelog": "1.0.10: إصلاح آخر 3 مواضع فيها HTML جوه نص مترجم — قائمة شكل النص بقت خيارات حقيقية، ومفتاحا الإظهار وحقل إيميل الإشعارات بقوا عناصر سليمة؛ مع مسح شامل (صفر مواضع متبقية) وترجمات إنجليزية."
     },
     "license": {
-      "version": "1.0.9",
-      "download_url": "https://momoussa001.github.io/rukn-updates/rukn-license-1.0.9.zip",
-      "sha256": "2ce383b414cae67172c23759d03ea161d8193aba6cac4b9bd07a42ab006a1ce2",
-      "size": 644738,
+      "version": "1.0.10",
+      "download_url": "https://momoussa001.github.io/rukn-updates/rukn-license-1.0.10.zip",
+      "sha256": "8b88418888ed8f9d198eb088437aa750aae23c8ee30b2396cfbf751823044cd3",
+      "size": 644737,
       "requires": "6.4",
       "requires_php": "7.4",
       "released_at": "2026-12-14",
-      "upgrade_notice": "١.٠.٩: حقول تخصيص الواجهة رجعت تشتغل (كانت بتظهر كنص HTML).",
-      "changelog": "1.0.9: إصلاح شاشتي تخصيص الواجهة — 14 حقل إدخال (لوجو/خلفية/ألوان/صور/مفاتيح) كانت بتظهر كنص HTML خام ومش موجودة كحقول؛ مع إصلاحات 1.0.7 و1.0.8."
+      "upgrade_notice": "١.٠.١٠: القائمة المنسدلة ومفاتيح الإظهار وحقل الإيميل اتصلحوا.",
+      "changelog": "1.0.10: إصلاح آخر 3 مواضع فيها HTML جوه نص مترجم — قائمة شكل النص بقت خيارات حقيقية، ومفتاحا الإظهار وحقل إيميل الإشعارات بقوا عناصر سليمة؛ مع مسح شامل (صفر مواضع متبقية) وترجمات إنجليزية."
     }
   }
 }
