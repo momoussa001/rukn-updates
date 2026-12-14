@@ -1,28 +1,28 @@
 {
   "schema": 3,
-  "generated_at": "2026-12-14T15:04:14Z",
+  "generated_at": "2026-12-14T15:11:42Z",
   "builds": {
     "system": {
-      "version": "1.0.8",
-      "download_url": "https://momoussa001.github.io/rukn-updates/rukn-1.0.8.zip",
-      "sha256": "71b3ebe428e1fde00a8d09ba0fb2836fc710a34cd26658cd99c29cf86f0e8999",
-      "size": 3211696,
+      "version": "1.0.9",
+      "download_url": "https://momoussa001.github.io/rukn-updates/rukn-1.0.9.zip",
+      "sha256": "e2d3ede52c80a0bc96192cbbe5cc0592b8f0444e921567c1e392f6d52f9448e9",
+      "size": 3211932,
       "requires": "6.4",
       "requires_php": "7.4",
       "released_at": "2026-12-14",
-      "upgrade_notice": "١.٠.٨: شاشة القفل بقت بلغة الواجهة بالكامل، مع إصلاحات صلاحية الدخول.",
-      "changelog": "1.0.8: شاشة القفل بقت بلغة الواجهة بالكامل (عنوان وزر وفقرة مترجمين) واتجاه البطاقة بيتبع لغة الواجهة؛ مع إصلاحات 1.0.7 (صلاحية دخول فريق ركن ورسالة الصلاحية)."
+      "upgrade_notice": "١.٠.٩: حقول تخصيص الواجهة رجعت تشتغل (كانت بتظهر كنص HTML).",
+      "changelog": "1.0.9: إصلاح شاشتي تخصيص الواجهة — 14 حقل إدخال (لوجو/خلفية/ألوان/صور/مفاتيح) كانت بتظهر كنص HTML خام ومش موجودة كحقول؛ مع إصلاحات 1.0.7 و1.0.8."
     },
     "license": {
-      "version": "1.0.8",
-      "download_url": "https://momoussa001.github.io/rukn-updates/rukn-license-1.0.8.zip",
-      "sha256": "6dcb51d0b86a458b4d4329fd7168923d9fa8cb1e11841a1002225cea382ac67f",
+      "version": "1.0.9",
+      "download_url": "https://momoussa001.github.io/rukn-updates/rukn-license-1.0.9.zip",
+      "sha256": "2ce383b414cae67172c23759d03ea161d8193aba6cac4b9bd07a42ab006a1ce2",
       "size": 644738,
       "requires": "6.4",
       "requires_php": "7.4",
       "released_at": "2026-12-14",
-      "upgrade_notice": "١.٠.٨: شاشة القفل بقت بلغة الواجهة بالكامل، مع إصلاحات صلاحية الدخول.",
-      "changelog": "1.0.8: شاشة القفل بقت بلغة الواجهة بالكامل (عنوان وزر وفقرة مترجمين) واتجاه البطاقة بيتبع لغة الواجهة؛ مع إصلاحات 1.0.7 (صلاحية دخول فريق ركن ورسالة الصلاحية)."
+      "upgrade_notice": "١.٠.٩: حقول تخصيص الواجهة رجعت تشتغل (كانت بتظهر كنص HTML).",
+      "changelog": "1.0.9: إصلاح شاشتي تخصيص الواجهة — 14 حقل إدخال (لوجو/خلفية/ألوان/صور/مفاتيح) كانت بتظهر كنص HTML خام ومش موجودة كحقول؛ مع إصلاحات 1.0.7 و1.0.8."
     }
   }
 }
