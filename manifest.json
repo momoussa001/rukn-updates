@@ -1,28 +1,28 @@
 {
-  "schema": 3,
-  "generated_at": "2026-12-14T17:39:23Z",
-  "builds": {
-    "system": {
-      "version": "1.0.20",
-      "download_url": "https://momoussa001.github.io/rukn-updates/rukn-1.0.20.zip",
-      "sha256": "c156acdf0e9fedb8b07e9f0febec9d06a1d089b1073da26055cf5c4ba1303687",
-      "size": 3162851,
-      "requires": "6.4",
-      "requires_php": "7.4",
-      "released_at": "2026-12-14",
-      "upgrade_notice": "١.٠.٢٠: HTML خرج من نصوص الترجمة في 16 موضع، والكتالوج اتبنى من الكود.",
-      "changelog": "1.0.20: الـHTML خرج من نصوص الترجمة في 16 موضع (الهيدر، شريط الرأس، القائمة الجانبية، زر الجولة، حبات حالة الترخيص، شروط EULA، وسوم PWA، الترقيم)، والنص الإنساني بس بقى جوه __()، والكتالوج اتبنى من الكود بـwp i18n make-pot + update-po --purge + make-mo (3357 مدخل، صفر msgid فيه HTML، صفر غير مترجم)، ووسم apple-mobile-web-app-title بقى بيظهر فعلًا في رأس لوحة التحكم بعد ما كان wp_kses_post بيشيله."
-    },
-    "license": {
-      "version": "1.0.20",
-      "download_url": "https://momoussa001.github.io/rukn-updates/rukn-license-1.0.20.zip",
-      "sha256": "eafab24e74c6f548292bb91fbabebd7acbb6cd422efbaca997139b18065a8ff7",
-      "size": 644886,
-      "requires": "6.4",
-      "requires_php": "7.4",
-      "released_at": "2026-12-14",
-      "upgrade_notice": "١.٠.٢٠: HTML خرج من نصوص الترجمة في 16 موضع، والكتالوج اتبنى من الكود.",
-      "changelog": "1.0.20: الـHTML خرج من نصوص الترجمة في 16 موضع (الهيدر، شريط الرأس، القائمة الجانبية، زر الجولة، حبات حالة الترخيص، شروط EULA، وسوم PWA، الترقيم)، والنص الإنساني بس بقى جوه __()، والكتالوج اتبنى من الكود بـwp i18n make-pot + update-po --purge + make-mo (3357 مدخل، صفر msgid فيه HTML، صفر غير مترجم)، ووسم apple-mobile-web-app-title بقى بيظهر فعلًا في رأس لوحة التحكم بعد ما كان wp_kses_post بيشيله."
-    }
+ "schema": 3,
+ "generated_at": "2026-12-15T20:15:00Z",
+ "builds": {
+  "system": {
+   "version": "1.0.42",
+   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-1.0.42.zip",
+   "sha256": "e1e16d0ca0e038e0df41e60571d9544691982cd3aa410dcaf6b5e8ba91d8e89e",
+   "size": 3269141,
+   "requires": "6.4",
+   "requires_php": "7.4",
+   "released_at": "2026-12-15",
+   "upgrade_notice": "١.٠.٤٢: رسائل حالة بلفظ الكيان الصح، عمود Date في جدول الاجتماعات، ورد مفهوم عند فشل الحفظ.",
+   "changelog": "1.0.42: رسائل تغيير الحالة بقت تستخدم لفظ الكيان الصح (حالة الاجتماع بقت: عقدت، وحالة المهمة بقت: خلصت)، وجدول الاجتماعات بقى فيه عمود تاريخ عنوانه Date في الوضع الإنجليزي، وأي خطأ أثناء الحفظ بيرجع رسالة مفهومة بدل جسم فاضي، وإصدار البلاجنين الاتنين اتأكد 1.0.42."
+  },
+  "license": {
+   "version": "1.0.42",
+   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-license-1.0.42.zip",
+   "sha256": "0e7f4c8e55424f43a15a60055af8054ca7ab8178a59a2ebd3dace494e5453081",
+   "size": 646646,
+   "requires": "6.4",
+   "requires_php": "7.4",
+   "released_at": "2026-12-15",
+   "upgrade_notice": "١.٠.٤٢: رسائل حالة بلفظ الكيان الصح، عمود Date في جدول الاجتماعات، ورد مفهوم عند فشل الحفظ.",
+   "changelog": "1.0.42: رسائل تغيير الحالة بقت تستخدم لفظ الكيان الصح (حالة الاجتماع بقت: عقدت، وحالة المهمة بقت: خلصت)، وجدول الاجتماعات بقى فيه عمود تاريخ عنوانه Date في الوضع الإنجليزي، وأي خطأ أثناء الحفظ بيرجع رسالة مفهومة بدل جسم فاضي، وإصدار البلاجنين الاتنين اتأكد 1.0.42."
   }
+ }
 }
