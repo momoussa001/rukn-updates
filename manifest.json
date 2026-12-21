@@ -4,7 +4,7 @@
  "builds": {
   "system": {
    "version": "2.8.21",
-   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.21.zip",
+   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.21-b2325.zip",
    "sha256": "b700db6f69ed5686bdefc75804e62f59a8b17b20147ce400f007873d92cd781c",
    "size": 4872206,
    "requires": "6.4",
