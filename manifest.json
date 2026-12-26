@@ -1,17 +1,17 @@
 {
  "schema": 3,
- "generated_at": "2026-12-26T17:35:07Z",
+ "generated_at": "2026-12-26T22:15:52Z",
  "builds": {
   "system": {
-   "version": "2.8.639",
-   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.639-a8db0703.zip",
-   "sha256": "a8db0703549e8a385d1eb0413a4330f7bf52dbb1a062671e314d7cb460d74329",
-   "size": 5511528,
+   "version": "2.8.640",
+   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.640-f0f9762a.zip",
+   "sha256": "f0f9762a5db7ca044480ea139bd02fcbf73bf9b7df6df860cdd42ca1edc88628",
+   "size": 5511947,
    "requires": "6.4",
    "requires_php": "7.4",
    "released_at": "2026-12-26",
-   "upgrade_notice": "2.8.639: الموقع بيبلّغ المركز بعد التفعيل وبعد أول تحقق ناجح، فالمركز بيعلّم الترخيص «مفعّل» بالتاريخ والدومين. البلاغ غير معطّل، وأي فشل شبكة بيتجاهل والتفعيل بيفضل شغال.",
-   "changelog": "2.8.639: includes/license-remote.php — دالة rukn_license_report_activation() بتبعت POST غير معطّل (blocking=false، timeout 5) على {hub}/wp-json/rukn/v1/license-activated بعد التفعيل الناجح وبعد أول تحقق ناجح (مرة كل 12 ساعة كحد أقصى). أي فشل بيتجاهل بصمت. مفيش تغيير في سلوك الترخيص المحلي."
+   "upgrade_notice": "2.8.640: النسخة الفاضية مبقتش تتقرأ كتالفة (0 صف = فاضية، مش خطأ)، ورسالة الاستعادة بتفرّق بين «فاضية» و«تالفة». صفحة ربط Google Drive بتفتح بدل 404. زرار «أرسل طلب تفعيل» في شاشة الترخيص لموقع لسه مااتفعّلش.",
+   "changelog": "2.8.640: includes/backup-verify.php + includes/backup-drill.php — النسخة اللي صفر صف / صفر جدول بتتوسم «فاضية» بدل «تالفة»، ورسالة اختبار الاستعادة بتقول فاضية مش فاشلة. screens/backups.php — رابط الإعدادات بقى rukn-drive (كان rukn-drive-settings → 404)، ووسم الصف الفاضي «(فاضية — لا توجد بيانات)». screens/license.php — فورم «أرسل طلب تفعيل» في حالة عدم وجود مفتاح (بيستخدم نفس مسار البلاغ للمركز). rukn.php — رقم الإصدار."
   },
   "license": {
    "version": "1.0.99",
