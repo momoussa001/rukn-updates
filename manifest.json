@@ -1,17 +1,17 @@
 {
  "schema": 3,
- "generated_at": "2026-12-26T22:21:05Z",
+ "generated_at": "2026-12-26T22:24:11Z",
  "builds": {
   "system": {
-   "version": "2.8.641",
-   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.641-256df6dd.zip",
-   "sha256": "256df6dddfc40d8ea850185f37ea9ae777a88b0c3e97cb4dbf4dfe403fb849b3",
-   "size": 5513134,
+   "version": "2.8.642",
+   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.642-08434966.zip",
+   "sha256": "084349666cc1745b322f0fe4f81c8b5d2ff488ec7808e0b4cbb51ce34c5a2952",
+   "size": 5513274,
    "requires": "6.4",
    "requires_php": "7.4",
    "released_at": "2026-12-27",
-   "upgrade_notice": "2.8.641: شاشة الترخيص بقى فيها سطر «قناة التحديث — نتيجة آخر فحص»: وقت الفحص، رابط المانيفست، والنتيجة أو نص الخطأ بالحرف، مع زر «افحص الآن» ولينك رفع الزيب يدويًا.",
-   "changelog": "2.8.641: includes/updater.php — دوال rukn_update_diag_get/set/check لتسجيل نتيجة كل فحص قناة في أوبشن rukn_update_diag. includes/class-rukn-updater.php — manifest() بيسجل نتيجة كل فحص: نجاح مع رقم آخر إصدار، أو نص رسالة الخطأ كما هي. screens/license.php — كارت تشخيص في شاشة الترخيص + معالج admin_post_rukn_update_diag لزر «افحص الآن» (فحص فوري بيتجاوز الكاش) + لينك «رفع زيب الإصدار يدويًا»."
+   "upgrade_notice": "2.8.642: كارت «قناة التحديث» بقى ظاهر دايمًا في شاشة الترخيص (حتى قبل أول فحص) وبيعمل فحص تلقائي مخفف مرة كل ١٠ دقايق.",
+   "changelog": "2.8.642: screens/license.php — الكارت بيظهر بمجرد وجود ترخيص (كان مخفي لحد ما أول فحص يتسجل)، وفحص تلقائي عند فتح الشاشة لو آخر فحص أقدم من ١٠ دقايق، وحالة «لم يتم أي فحص بعد»."
   },
   "license": {
    "version": "1.0.99",
