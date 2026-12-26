@@ -1,17 +1,17 @@
 {
  "schema": 3,
- "generated_at": "2026-12-26T22:24:11Z",
+ "generated_at": "2026-12-26T22:27:00Z",
  "builds": {
   "system": {
-   "version": "2.8.642",
-   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.642-08434966.zip",
-   "sha256": "084349666cc1745b322f0fe4f81c8b5d2ff488ec7808e0b4cbb51ce34c5a2952",
+   "version": "2.8.643",
+   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.643-50dbe9dc.zip",
+   "sha256": "50dbe9dcf6ca7ac3d1e4ce616212e0b307737af8dbd837c25b3ce40025f46a2c",
    "size": 5513274,
    "requires": "6.4",
    "requires_php": "7.4",
    "released_at": "2026-12-27",
-   "upgrade_notice": "2.8.642: كارت «قناة التحديث» بقى ظاهر دايمًا في شاشة الترخيص (حتى قبل أول فحص) وبيعمل فحص تلقائي مخفف مرة كل ١٠ دقايق.",
-   "changelog": "2.8.642: screens/license.php — الكارت بيظهر بمجرد وجود ترخيص (كان مخفي لحد ما أول فحص يتسجل)، وفحص تلقائي عند فتح الشاشة لو آخر فحص أقدم من ١٠ دقايق، وحالة «لم يتم أي فحص بعد»."
+   "upgrade_notice": "2.8.643: إصدار إثبات لقناة التحديث — نفس كود 2.8.642 مع رقم إصدار أحدث، للتأكد إن المواقع بتلقط التحديث لوحدها.",
+   "changelog": "2.8.643: تغيير رقم الإصدار فقط لاختبار القناة (لا تغيير في السلوك)."
   },
   "license": {
    "version": "1.0.99",
