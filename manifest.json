@@ -1,17 +1,17 @@
 {
  "schema": 3,
- "generated_at": "2026-12-26T22:15:52Z",
+ "generated_at": "2026-12-26T22:21:05Z",
  "builds": {
   "system": {
-   "version": "2.8.640",
-   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.640-f0f9762a.zip",
-   "sha256": "f0f9762a5db7ca044480ea139bd02fcbf73bf9b7df6df860cdd42ca1edc88628",
-   "size": 5511947,
+   "version": "2.8.641",
+   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.641-256df6dd.zip",
+   "sha256": "256df6dddfc40d8ea850185f37ea9ae777a88b0c3e97cb4dbf4dfe403fb849b3",
+   "size": 5513134,
    "requires": "6.4",
    "requires_php": "7.4",
-   "released_at": "2026-12-26",
-   "upgrade_notice": "2.8.640: النسخة الفاضية مبقتش تتقرأ كتالفة (0 صف = فاضية، مش خطأ)، ورسالة الاستعادة بتفرّق بين «فاضية» و«تالفة». صفحة ربط Google Drive بتفتح بدل 404. زرار «أرسل طلب تفعيل» في شاشة الترخيص لموقع لسه مااتفعّلش.",
-   "changelog": "2.8.640: includes/backup-verify.php + includes/backup-drill.php — النسخة اللي صفر صف / صفر جدول بتتوسم «فاضية» بدل «تالفة»، ورسالة اختبار الاستعادة بتقول فاضية مش فاشلة. screens/backups.php — رابط الإعدادات بقى rukn-drive (كان rukn-drive-settings → 404)، ووسم الصف الفاضي «(فاضية — لا توجد بيانات)». screens/license.php — فورم «أرسل طلب تفعيل» في حالة عدم وجود مفتاح (بيستخدم نفس مسار البلاغ للمركز). rukn.php — رقم الإصدار."
+   "released_at": "2026-12-27",
+   "upgrade_notice": "2.8.641: شاشة الترخيص بقى فيها سطر «قناة التحديث — نتيجة آخر فحص»: وقت الفحص، رابط المانيفست، والنتيجة أو نص الخطأ بالحرف، مع زر «افحص الآن» ولينك رفع الزيب يدويًا.",
+   "changelog": "2.8.641: includes/updater.php — دوال rukn_update_diag_get/set/check لتسجيل نتيجة كل فحص قناة في أوبشن rukn_update_diag. includes/class-rukn-updater.php — manifest() بيسجل نتيجة كل فحص: نجاح مع رقم آخر إصدار، أو نص رسالة الخطأ كما هي. screens/license.php — كارت تشخيص في شاشة الترخيص + معالج admin_post_rukn_update_diag لزر «افحص الآن» (فحص فوري بيتجاوز الكاش) + لينك «رفع زيب الإصدار يدويًا»."
   },
   "license": {
    "version": "1.0.99",
