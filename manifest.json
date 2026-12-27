@@ -1,17 +1,17 @@
 {
  "schema": 3,
- "generated_at": "2026-12-27T09:43:00Z",
+ "generated_at": "2026-12-27T09:45:00Z",
  "builds": {
   "system": {
-   "version": "2.8.666",
-   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.666-c9f34a7e.zip",
-   "sha256": "c9f34a7eccfbeae031c27f0f664777bf7b8ad88fd50c7139d218d5258396fdd6",
-   "size": 5523686,
+   "version": "2.8.667",
+   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.667-aa59849a.zip",
+   "sha256": "aa59849a19f31b1c8c36dc5646bc374a9783d6bc9596b0e9e88fd7fd108c1a97",
+   "size": 5523904,
    "requires": "6.4",
    "requires_php": "7.4",
    "released_at": "2026-12-27",
-   "upgrade_notice": "2.8.666: مخالفات التباين في الداكن (شارات النموذج، عدّاد الوارد، زر طي القائمة).",
-   "changelog": "2.8.666: assets/rukn-bundle.css — nx-chip/nx-inbox-count/nx-rail-fold في [data-theme=dark]."
+   "upgrade_notice": "2.8.667: تباين الداكن في الشارات وزر «⋯» والأزرار الأيقونية.",
+   "changelog": "2.8.667: assets/rukn-bundle.css — nx-chip *, nx-dots/kebab، nx-rail-fold."
   },
   "license": {
    "version": "1.1.0",
