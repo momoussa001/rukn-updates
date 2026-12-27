@@ -1,17 +1,17 @@
 {
  "schema": 3,
- "generated_at": "2026-12-27T10:52:00Z",
+ "generated_at": "2026-12-27T10:57:00Z",
  "builds": {
   "system": {
-   "version": "2.8.674",
-   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.674-4ce1bcd9.zip",
-   "sha256": "4ce1bcd976642c002c0290afaabf79506033d12992c772c29d9c55d6f3188364",
-   "size": 5525674,
+   "version": "2.8.675",
+   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.675-96b69505.zip",
+   "sha256": "96b6950588d29c16f85fbf16fd15c68b6f6d64ac8e266022ec0e0cce62fa55b3",
+   "size": 5525848,
    "requires": "6.4",
    "requires_php": "7.4",
    "released_at": "2026-12-27",
-   "upgrade_notice": "2.8.674: أسطح الوضع الداكن غامقة (كروت/جداول/حوارات) + النشط في القائمة سطر خفيف + زر التوست.",
-   "changelog": "2.8.674: assets/rukn-bundle.css — كروت وجداول وحوارات ونشط القائمة وزر التوست في [data-theme=dark]."
+   "upgrade_notice": "2.8.675: النشط في القائمة سطر خفيف + تبويبات الداكن غامقة.",
+   "changelog": "2.8.675: assets/rukn-bundle.css — nx-railitem.on وseg/nx-tabs في [data-theme=dark]."
   },
   "license": {
    "version": "1.1.0",
