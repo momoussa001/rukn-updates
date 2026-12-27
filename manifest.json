@@ -1,17 +1,17 @@
 {
  "schema": 3,
- "generated_at": "2026-12-27T15:09:00Z",
+ "generated_at": "2026-12-27T15:25:00Z",
  "builds": {
   "system": {
-   "version": "2.8.705",
-   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.705-74f47094.zip",
-   "sha256": "74f47094c4c3db32ebfab0ea793fb529a8e76f2d73bdb18c5bcf20165a6d4546",
-   "size": 5529277,
+   "version": "2.8.706",
+   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.706-108b265b.zip",
+   "sha256": "108b265b09748b2992c29580342c7f5b3a51220c79c5c2f47e09a26f6110c19b",
+   "size": 5529423,
    "requires": "6.4",
    "requires_php": "7.4",
    "released_at": "2026-12-27",
-   "upgrade_notice": "2.8.705: شريط الأدوات في الداكن.",
-   "changelog": "2.8.705: .rk-toolbar dark."
+   "upgrade_notice": "2.8.706: الأسطح الفاتحة المتبقية في الداكن.",
+   "changelog": "2.8.706: rk-tag/rk-rlib-kpi/chipbtn/nx-tab.on/selects + rkc-gcard."
   },
   "license": {
    "version": "1.1.0",
