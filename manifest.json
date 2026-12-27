@@ -1,17 +1,17 @@
 {
  "schema": 3,
- "generated_at": "2026-12-27T07:52:50Z",
+ "generated_at": "2026-12-27T07:56:23Z",
  "builds": {
   "system": {
-   "version": "2.8.648",
-   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.648-b7f62794.zip",
-   "sha256": "b7f6279439f6cb0b77abe1b15958995890ea3669fb11fbeb609e8664dbd6afed",
-   "size": 5514105,
+   "version": "2.8.649",
+   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.649-8ed5d1f6.zip",
+   "sha256": "8ed5d1f60d5d25dc0716efa153be2fe02352547640cb51499be16cd992f73e6e",
+   "size": 5514749,
    "requires": "6.4",
    "requires_php": "7.4",
    "released_at": "2026-12-27",
-   "upgrade_notice": "2.8.648: إصلاح فهرس قديم (task_project) كان متزرع غلط على جدول الأعضاء وبيمنع إضافة أي عضو جديد على المواقع القديمة.",
-   "changelog": "2.8.648: includes/upgrade.php — rukn_ensure_tables() بتشيل الفهرس القديم task_project من جدول الأعضاء لو موجود، وبتسجله في السجل."
+   "upgrade_notice": "2.8.649: «فحص قاعدة البيانات» بقى يفرّق بين الجداول الأساسية الناقصة فعلاً (عطل) وجداول الوحدات اللي بتتعمل أول مرة تفتح الوحدة (مش عطل)، فما بقاش يعرض مشكلة وهمية.",
+   "changelog": "2.8.649: includes/db-check.php — فصل الفحص لسطرين: «الجداول الأساسية (48)» بحالة نجاح/فشل حقيقية، و«جداول وحدات إضافية» بحالة معلوماتية مع عددها وأسماء أول ١٠ منها."
   },
   "license": {
    "version": "1.1.0",
