@@ -1,17 +1,17 @@
 {
  "schema": 3,
- "generated_at": "2026-12-27T13:59:00Z",
+ "generated_at": "2026-12-27T14:11:00Z",
  "builds": {
   "system": {
-   "version": "2.8.698",
-   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.698-ae4f31e7.zip",
-   "sha256": "ae4f31e7078b5f815cd4c284cf4ee01bcbeeee72bd7e6dbfbe02fb9c8522b55f",
-   "size": 5528692,
+   "version": "2.8.699",
+   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.699-6be41771.zip",
+   "sha256": "6be41771bf5043bb5bbd3d09746b51a5586cf9d89f066b473a70119d0a91d12a",
+   "size": 5528889,
    "requires": "6.4",
    "requires_php": "7.4",
    "released_at": "2026-12-27",
-   "upgrade_notice": "2.8.698: جداول وشات وشارات وحدود.",
-   "changelog": "2.8.698: dark tables/chat/viewbtn/seg + light badges/select borders."
+   "upgrade_notice": "2.8.699: العروض المحفوظة ومعاينات الشهادات والشات في الداكن.",
+   "changelog": "2.8.699: rk-sv-btn, rkc-thumb, rk-chat-box/composer."
   },
   "license": {
    "version": "1.1.0",
