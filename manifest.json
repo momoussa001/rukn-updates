@@ -1,17 +1,17 @@
 {
  "schema": 3,
- "generated_at": "2026-12-27T16:05:00Z",
+ "generated_at": "2026-12-27T16:16:48Z",
  "builds": {
   "system": {
-   "version": "2.8.711",
-   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.711-becd6f48.zip",
-   "sha256": "becd6f48638d038afb3545fc34133fb51074c9ee33eef30b80809eb05131ba3d",
-   "size": 5529639,
+   "version": "2.8.712",
+   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.712-c5dac8eb.zip",
+   "sha256": "c5dac8eb84e2ce9ea861ab7fd86e4874e3074f3b00fe016a5ebbd9dbd253a0e2",
+   "size": 5464919,
    "requires": "6.4",
    "requires_php": "7.4",
    "released_at": "2026-12-27",
-   "upgrade_notice": "2.8.711: مكونات الشات في الداكن.",
-   "changelog": "2.8.711: [class*=rk-chat] dark."
+   "upgrade_notice": "2.8.712: بطاقة الحضور في الدردشة في الداكن.",
+   "changelog": "2.8.712: screens/chat.php — .rk-pres-card بقت var(--rk-surface); tokens2 — خلفية داكنة ونص فاتح لبطاقة الحضور."
   },
   "license": {
    "version": "1.1.0",
