@@ -1,17 +1,17 @@
 {
  "schema": 3,
- "generated_at": "2026-12-27T12:16:00Z",
+ "generated_at": "2026-12-27T12:23:00Z",
  "builds": {
   "system": {
-   "version": "2.8.684",
-   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.684-e6677767.zip",
-   "sha256": "e6677767cb364307390aa33792446fd96f755eb4a16a2882a0ec2ebee24ea2a2",
-   "size": 5527946,
+   "version": "2.8.685",
+   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.685-46d1af66.zip",
+   "sha256": "46d1af66444c584a8cc9eeeea8e978d25ce00c3ded3843aa605df6b82d5fce73",
+   "size": 5528054,
    "requires": "6.4",
    "requires_php": "7.4",
    "released_at": "2026-12-27",
-   "upgrade_notice": "2.8.684: تباين نصوص الأزرار والشارات في الداكن.",
-   "changelog": "2.8.684: rk-nav-item/rk-quick/nx-btn.line children + chat/badges."
+   "upgrade_notice": "2.8.685: تباين أزرار وعناصر القائمة النشطة في الداكن.",
+   "changelog": "2.8.685: specificity أعلى من tokens2 (rk-nav-item.on, nx-btn.solid, borders)."
   },
   "license": {
    "version": "1.1.0",
