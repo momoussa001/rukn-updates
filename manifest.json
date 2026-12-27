@@ -1,17 +1,17 @@
 {
  "schema": 3,
- "generated_at": "2026-12-27T15:31:00Z",
+ "generated_at": "2026-12-27T15:41:00Z",
  "builds": {
   "system": {
-   "version": "2.8.707",
-   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.707-d77d49b7.zip",
-   "sha256": "d77d49b729e9eb4f4cd83f2d7d9591b5a77c79098670c6978db1f6beaa7ca936",
-   "size": 5529277,
+   "version": "2.8.708",
+   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.708-81f45da4.zip",
+   "sha256": "81f45da49b80c2efa6264d7e56badf6e4ada77be873ad2eeed19ae1c17ed8256",
+   "size": 5529392,
    "requires": "6.4",
    "requires_php": "7.4",
    "released_at": "2026-12-27",
-   "upgrade_notice": "2.8.707: رجوع عن 2.8.706.",
-   "changelog": "2.8.707: إزالة بلوك 706."
+   "upgrade_notice": "2.8.708: الشارات والنص الخافت في الداكن.",
+   "changelog": "2.8.708: nx-chip/rk-badge/rk-tag + --rk-ink-2 #c8d4e6."
   },
   "license": {
    "version": "1.1.0",
