@@ -1,17 +1,17 @@
 {
  "schema": 3,
- "generated_at": "2026-12-27T08:29:00Z",
+ "generated_at": "2026-12-27T08:36:00Z",
  "builds": {
   "system": {
-   "version": "2.8.651",
-   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.651-378c2f7a.zip",
-   "sha256": "378c2f7acbd2f5a58c8c8e577057e9fb329435da39fc4c2d1548933a70d1f89d",
-   "size": 5516468,
+   "version": "2.8.653",
+   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.653-2be0dad4.zip",
+   "sha256": "2be0dad422c690c18dd94f0d103b69e5cd66f13e982c60d9cc829cf001f0e8df",
+   "size": 5517327,
    "requires": "6.4",
    "requires_php": "7.4",
    "released_at": "2026-12-27",
-   "upgrade_notice": "2.8.651: إصلاح جذري — التنظيف النصي للشاشات كان بيحوّل أي نقطتين متتاليتين لنقطة واحدة في الـHTML كله، فكان بيكسر أي سكربت جوه الصفحة فيه spread (دردشة الفريق مثلًا) ويموّته بصمت. بقى التنظيف بيتخطى script/style/textarea/pre/code.",
-   "changelog": "2.8.651: includes/text-clean.php — دالة rukn_text_clean_html() جديدة تطبّق التنظيف على النص الظاهر فقط وتتخطى بلوكات السكربت والأنماط والنصوص المحفوظة."
+   "upgrade_notice": "2.8.653: مدير ركن بقى يقدر ينشئ مشروع ويفتح لوحته، ومن ينشئ مشروع يبقى مسؤوله الافتراضي.",
+   "changelog": "2.8.653: includes/tasks-access.php — rukn_task_is_manager بتحسب حامل rukn_tasks_edit مديرًا للمهام؛ includes/tasks-data.php — lead_user_id بياخد المنشئ افتراضيًا."
   },
   "license": {
    "version": "1.1.0",
