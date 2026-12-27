@@ -1,17 +1,17 @@
 {
  "schema": 3,
- "generated_at": "2026-12-27T08:46:00Z",
+ "generated_at": "2026-12-27T08:56:00Z",
  "builds": {
   "system": {
-   "version": "2.8.655",
-   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.655-76379e2f.zip",
-   "sha256": "76379e2ff53edf7bde7805ea4c50e787357460dc608ae9a335abcc1a2a4434f8",
-   "size": 5519516,
+   "version": "2.8.656",
+   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.656-19a3ff59.zip",
+   "sha256": "19a3ff594d7cd9dbde3e209dbd4818c3e82fbbc6e9ef0e332a3d187bc402acd3",
+   "size": 5520118,
    "requires": "6.4",
    "requires_php": "7.4",
    "released_at": "2026-12-27",
-   "upgrade_notice": "2.8.655: فشل إرسال الشهادة بالبريد بقى يعرض ردّ خادم البريد الحقيقي بدل رسالة «الموقع غير مضبوط» المضللة.",
-   "changelog": "2.8.655: includes/certificates.php — التقاط wp_mail_failed وعرض نص الخطأ الحقيقي في رسالة الفشل."
+   "upgrade_notice": "2.8.656: المُرسِل المضبوط بقى بيتطبّق على كل رسائل الموقع — إرسال الشهادات والإشعارات بقى بيوصل فعلًا بدل ما مزوّد البريد يرفضه.",
+   "changelog": "2.8.656: includes/sending.php — فلترا wp_mail_from و wp_mail_from_name بيستخدموا «بريد المُرسِل» و«اسم المُرسِل» من شاشة الإرسال."
   },
   "license": {
    "version": "1.1.0",
