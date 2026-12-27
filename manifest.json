@@ -1,17 +1,17 @@
 {
  "schema": 3,
- "generated_at": "2026-12-27T09:46:00Z",
+ "generated_at": "2026-12-27T09:52:00Z",
  "builds": {
   "system": {
-   "version": "2.8.668",
-   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.668-672bc100.zip",
-   "sha256": "672bc10021ae74e922e5c55d1264cb6b0f2c9e9e1d93568fbe29f82ad9a9fea2",
-   "size": 5524236,
+   "version": "2.8.669",
+   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.669-f4bf01f1.zip",
+   "sha256": "f4bf01f16585360d320de44549bb7f384d8955b8c0e7ddc5894f239481b5c521",
+   "size": 5524840,
    "requires": "6.4",
    "requires_php": "7.4",
    "released_at": "2026-12-27",
-   "upgrade_notice": "2.8.668: حقول الإدخال في الوضع الداكن بقت غامقة ومقروءة.",
-   "changelog": "2.8.668: assets/rukn-bundle.css — input/textarea/select/placeholder/focus في [data-theme=dark]."
+   "upgrade_notice": "2.8.669: التحديث التلقائي بيشتغل من عند ركن نفسه بدل الاعتماد على WP-Cron.",
+   "changelog": "2.8.669: includes/updater.php — rukn_auto_update_tick() على admin_init بينفّذ Plugin_Upgrader لما المفتاح مفتوح وفيه إصدار أحدث."
   },
   "license": {
    "version": "1.1.0",
