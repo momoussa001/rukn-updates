@@ -1,17 +1,17 @@
 {
  "schema": 3,
- "generated_at": "2026-12-27T11:01:00Z",
+ "generated_at": "2026-12-27T11:08:00Z",
  "builds": {
   "system": {
-   "version": "2.8.676",
-   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.676-0ac997db.zip",
-   "sha256": "0ac997dbce1c9a52218dcafb871f8dd3542a77806b9607fa6c97e917b4851d35",
-   "size": 5525994,
+   "version": "2.8.677",
+   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.677-126f7d47.zip",
+   "sha256": "126f7d47ec537dc70f5bfb4976b518296505af756dd0889db4e878417fbaa4c4",
+   "size": 5526231,
    "requires": "6.4",
    "requires_php": "7.4",
    "released_at": "2026-12-27",
-   "upgrade_notice": "2.8.676: تصحيح النشط في القائمة وزر التوست الأصفر.",
-   "changelog": "2.8.676: assets/rukn-bundle.css — nx-railitem.on للحاوية والرابط، وأزرار warn/amber/gold."
+   "upgrade_notice": "2.8.677: النشط في القائمة سطر خفيف + شريط التحديث غامق.",
+   "changelog": "2.8.677: assets/rukn-bundle.css — متغيرات nx-railitem.on و#rk-update في الداكن."
   },
   "license": {
    "version": "1.1.0",
