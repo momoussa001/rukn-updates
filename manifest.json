@@ -1,17 +1,17 @@
 {
  "schema": 3,
- "generated_at": "2026-12-27T13:33:00Z",
+ "generated_at": "2026-12-27T13:37:00Z",
  "builds": {
   "system": {
-   "version": "2.8.695",
-   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.695-323c2302.zip",
-   "sha256": "323c2302e9373cbda0afc9f3f6ec6a6743cb4daed22daef0c645ba03b3d5e864",
-   "size": 5528440,
+   "version": "2.8.696",
+   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.696-06f192c0.zip",
+   "sha256": "06f192c0580c3a47fa4d28fd2612f4ebab77371e642f408688c0e16ea245f531",
+   "size": 5528497,
    "requires": "6.4",
    "requires_php": "7.4",
    "released_at": "2026-12-27",
-   "upgrade_notice": "2.8.695: العنصر النشط في الوجهات أزرق بنص أبيض في الداكن.",
-   "changelog": "2.8.695: tokens2 dark branch للعنصر النشط في الوجهات."
+   "upgrade_notice": "2.8.696: العنصر النشط في الوجهات (تخصيص أعلى).",
+   "changelog": "2.8.696: #wpbody-content prefix للقاعدة."
   },
   "license": {
    "version": "1.1.0",
