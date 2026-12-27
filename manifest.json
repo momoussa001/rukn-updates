@@ -1,17 +1,17 @@
 {
  "schema": 3,
- "generated_at": "2026-12-27T13:49:00Z",
+ "generated_at": "2026-12-27T13:59:00Z",
  "builds": {
   "system": {
-   "version": "2.8.697",
-   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.697-66c17e0f.zip",
-   "sha256": "66c17e0f26ba3196ab7569f4808cbb9fe6243b0f9fba85b8af1926611d01d129",
-   "size": 5528535,
+   "version": "2.8.698",
+   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.698-ae4f31e7.zip",
+   "sha256": "ae4f31e7078b5f815cd4c284cf4ee01bcbeeee72bd7e6dbfbe02fb9c8522b55f",
+   "size": 5528692,
    "requires": "6.4",
    "requires_php": "7.4",
    "released_at": "2026-12-27",
-   "upgrade_notice": "2.8.697: حدود الحقول والـsegments في الداكن 3:1.",
-   "changelog": "2.8.697: #3a4763/#2b3650 → #6b82b0 في قواعد الداكن + نصوص rk-views."
+   "upgrade_notice": "2.8.698: جداول وشات وشارات وحدود.",
+   "changelog": "2.8.698: dark tables/chat/viewbtn/seg + light badges/select borders."
   },
   "license": {
    "version": "1.1.0",
