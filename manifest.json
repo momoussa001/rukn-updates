@@ -1,17 +1,17 @@
 {
  "schema": 3,
- "generated_at": "2026-12-27T13:12:00Z",
+ "generated_at": "2026-12-27T13:18:00Z",
  "builds": {
   "system": {
-   "version": "2.8.691",
-   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.691-7c088736.zip",
-   "sha256": "7c088736e3b44a350e6a6cdcab776c1892b2d6a229cad82700c8e623bb309625",
-   "size": 5528315,
+   "version": "2.8.692",
+   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.692-3f895c8f.zip",
+   "sha256": "3f895c8fc261fc4a18bfb434b99b3f574bb232adeb344a1fb947cb60b9e3f808",
+   "size": 5528342,
    "requires": "6.4",
    "requires_php": "7.4",
    "released_at": "2026-12-27",
-   "upgrade_notice": "2.8.691: إصلاحات تباين من المصدر.",
-   "changelog": "2.8.691: ux3 dark btn border، tokens2 nav-item.on للفاتح فقط، ds3 nav-item border."
+   "upgrade_notice": "2.8.692: زر الخطر وحدود التابات.",
+   "changelog": "2.8.692: .nx-btn.bad خلفية فاتحة/غامقة بنص مقروء، .nx-tabs حد 3:1."
   },
   "license": {
    "version": "1.1.0",
