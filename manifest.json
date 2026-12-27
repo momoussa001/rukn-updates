@@ -1,17 +1,17 @@
 {
  "schema": 3,
- "generated_at": "2026-12-27T10:34:00Z",
+ "generated_at": "2026-12-27T10:40:00Z",
  "builds": {
   "system": {
-   "version": "2.8.671",
-   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.671-0403a696.zip",
-   "sha256": "0403a696f7196f71bc1c4af9b2cf91e2e69cf7d7ebaabfa5353bdbcaa562e174",
-   "size": 5525075,
+   "version": "2.8.672",
+   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.672-06d3df62.zip",
+   "sha256": "06d3df62a8c342d1eff7e4b693d477da4cc273fbde8af2a6ad378688065d867a",
+   "size": 5525300,
    "requires": "6.4",
    "requires_php": "7.4",
    "released_at": "2026-12-27",
-   "upgrade_notice": "2.8.671: إصلاح التحديث التلقائي الذاتي (ترانزيينت update_plugins).",
-   "changelog": "2.8.671: includes/updater.php — wp_update_plugins() قبل الترقية + throttle دقيقتين."
+   "upgrade_notice": "2.8.672: إصلاح — التحديث التلقائي كان بيسيب البلاجن معطّل.",
+   "changelog": "2.8.672: includes/updater.php — activate_plugin() بعد الترقية لو البلاجن مش فعّال."
   },
   "license": {
    "version": "1.1.0",
