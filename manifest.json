@@ -1,17 +1,17 @@
 {
  "schema": 3,
- "generated_at": "2026-12-27T13:26:00Z",
+ "generated_at": "2026-12-27T13:29:00Z",
  "builds": {
   "system": {
-   "version": "2.8.693",
-   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.693-cffa0971.zip",
-   "sha256": "cffa09716adff0a0dfbbc2265037b955cf45759d5c45e8de53b4693d46319726",
-   "size": 5528350,
+   "version": "2.8.694",
+   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.694-aca95019.zip",
+   "sha256": "aca950197ad3ab0a1bec8efa9e7aacab58fcc9e1e1c54294ffa98fea37ea591f",
+   "size": 5528353,
    "requires": "6.4",
    "requires_php": "7.4",
    "released_at": "2026-12-27",
-   "upgrade_notice": "2.8.693: العنصر النشط في شريط الوجهات بتوكنز الوضعين.",
-   "changelog": "2.8.693: tokens2 #eef4fb → var(--ds-brand-soft) في 3 قواعد."
+   "upgrade_notice": "2.8.694: نص العنصر النشط في الوجهات بلون الوضع.",
+   "changelog": "2.8.694: color var(--ds-brand) بدل --rk-brand في قواعد الوجهات."
   },
   "license": {
    "version": "1.1.0",
