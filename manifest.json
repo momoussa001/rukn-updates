@@ -1,17 +1,17 @@
 {
  "schema": 3,
- "generated_at": "2026-12-27T09:54:00Z",
+ "generated_at": "2026-12-27T10:34:00Z",
  "builds": {
   "system": {
-   "version": "2.8.670",
-   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.670-d8bfe9e8.zip",
-   "sha256": "d8bfe9e8926f478ddf2353e1863e1e5f8aeadc22e4c424914e5550664c1e2685",
-   "size": 5524870,
+   "version": "2.8.671",
+   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.671-0403a696.zip",
+   "sha256": "0403a696f7196f71bc1c4af9b2cf91e2e69cf7d7ebaabfa5353bdbcaa562e174",
+   "size": 5525075,
    "requires": "6.4",
    "requires_php": "7.4",
    "released_at": "2026-12-27",
-   "upgrade_notice": "2.8.670: إصدار اختبار التحديث التلقائي الذاتي.",
-   "changelog": "2.8.670: مطابق لـ2.8.669."
+   "upgrade_notice": "2.8.671: إصلاح التحديث التلقائي الذاتي (ترانزيينت update_plugins).",
+   "changelog": "2.8.671: includes/updater.php — wp_update_plugins() قبل الترقية + throttle دقيقتين."
   },
   "license": {
    "version": "1.1.0",
