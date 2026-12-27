@@ -1,17 +1,17 @@
 {
  "schema": 3,
- "generated_at": "2026-12-27T08:36:00Z",
+ "generated_at": "2026-12-27T08:40:00Z",
  "builds": {
   "system": {
-   "version": "2.8.653",
-   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.653-2be0dad4.zip",
-   "sha256": "2be0dad422c690c18dd94f0d103b69e5cd66f13e982c60d9cc829cf001f0e8df",
-   "size": 5517327,
+   "version": "2.8.654",
+   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.654-1682f773.zip",
+   "sha256": "1682f773d7588c0c69d1031f469e1218053a03a8030a8b831bac8f0d858f3ef2",
+   "size": 5519176,
    "requires": "6.4",
    "requires_php": "7.4",
    "released_at": "2026-12-27",
-   "upgrade_notice": "2.8.653: مدير ركن بقى يقدر ينشئ مشروع ويفتح لوحته، ومن ينشئ مشروع يبقى مسؤوله الافتراضي.",
-   "changelog": "2.8.653: includes/tasks-access.php — rukn_task_is_manager بتحسب حامل rukn_tasks_edit مديرًا للمهام؛ includes/tasks-data.php — lead_user_id بياخد المنشئ افتراضيًا."
+   "upgrade_notice": "2.8.654: روابط المشاركة بقى فيها مرفقات (PDF/صور/Word/Excel/نص حتى 5 ميجا) وردود متسلسلة على التعليقات، من غير تسجيل دخول.",
+   "changelog": "2.8.654: includes/share.php — رفع مرفق مع تعليق المشاركة (تحقق امتداد ونوع وحجم على السيرفر)، زرار رد لكل تعليق مع parent_id، وأعمدة attachment_url/attachment_name بتتضاف مرة واحدة."
   },
   "license": {
    "version": "1.1.0",
