@@ -1,17 +1,17 @@
 {
  "schema": 3,
- "generated_at": "2026-12-27T08:40:00Z",
+ "generated_at": "2026-12-27T08:46:00Z",
  "builds": {
   "system": {
-   "version": "2.8.654",
-   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.654-1682f773.zip",
-   "sha256": "1682f773d7588c0c69d1031f469e1218053a03a8030a8b831bac8f0d858f3ef2",
-   "size": 5519176,
+   "version": "2.8.655",
+   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.655-76379e2f.zip",
+   "sha256": "76379e2ff53edf7bde7805ea4c50e787357460dc608ae9a335abcc1a2a4434f8",
+   "size": 5519516,
    "requires": "6.4",
    "requires_php": "7.4",
    "released_at": "2026-12-27",
-   "upgrade_notice": "2.8.654: روابط المشاركة بقى فيها مرفقات (PDF/صور/Word/Excel/نص حتى 5 ميجا) وردود متسلسلة على التعليقات، من غير تسجيل دخول.",
-   "changelog": "2.8.654: includes/share.php — رفع مرفق مع تعليق المشاركة (تحقق امتداد ونوع وحجم على السيرفر)، زرار رد لكل تعليق مع parent_id، وأعمدة attachment_url/attachment_name بتتضاف مرة واحدة."
+   "upgrade_notice": "2.8.655: فشل إرسال الشهادة بالبريد بقى يعرض ردّ خادم البريد الحقيقي بدل رسالة «الموقع غير مضبوط» المضللة.",
+   "changelog": "2.8.655: includes/certificates.php — التقاط wp_mail_failed وعرض نص الخطأ الحقيقي في رسالة الفشل."
   },
   "license": {
    "version": "1.1.0",
