@@ -1,17 +1,17 @@
 {
  "schema": 3,
- "generated_at": "2026-12-27T09:26:00Z",
+ "generated_at": "2026-12-27T09:29:00Z",
  "builds": {
   "system": {
-   "version": "2.8.660",
-   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.660-e093b952.zip",
-   "sha256": "e093b9521e391f2f8b53e2fd454049eefdb7282e79ce0a42d845fadea01357de",
-   "size": 5522404,
+   "version": "2.8.661",
+   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.661-18bb31fe.zip",
+   "sha256": "18bb31feffb8865b52055d9b6f32d12e05a180bc5ca327a901570064acb10e57",
+   "size": 5522695,
    "requires": "6.4",
    "requires_php": "7.4",
    "released_at": "2026-12-27",
-   "upgrade_notice": "2.8.660: الوضع الداكن في شاشة الترخيص اتصلح — النصوص والأزرار بقت مقروءة.",
-   "changelog": "2.8.660: assets/rukn-ui.css — قواعد [data-theme=dark] لشاشة الترخيص (.rkx-note/.rkx-card/.rkx-stage وأزرارها وروابطها)."
+   "upgrade_notice": "2.8.661: استكمال إصلاح الوضع الداكن في شاشة الترخيص.",
+   "changelog": "2.8.661: assets/rukn-bundle.css — قواعد .nx-app[data-theme=dark] لعناصر شاشة الترخيص."
   },
   "license": {
    "version": "1.1.0",
