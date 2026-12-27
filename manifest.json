@@ -1,17 +1,17 @@
 {
  "schema": 3,
- "generated_at": "2026-12-26T22:30:20Z",
+ "generated_at": "2026-12-27T07:41:16Z",
  "builds": {
   "system": {
-   "version": "2.8.645",
-   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.645-805046a7.zip",
-   "sha256": "805046a7fb2e0a3466d9c2ab47e6902599646af8d4bcbccf75ad4659f4fabad7",
-   "size": 5513377,
+   "version": "2.8.646",
+   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.646-7576847b.zip",
+   "sha256": "7576847b78de0ddaa0cc649357db4f695601bf2705abdac0307f9cd1d2325052",
+   "size": 5513540,
    "requires": "6.4",
    "requires_php": "7.4",
    "released_at": "2026-12-27",
-   "upgrade_notice": "2.8.645: رقم إصدار أحدث فقط — إثبات إن المواقع بتلقط التحديث لوحدها من القناة.",
-   "changelog": "2.8.645: تغيير رقم الإصدار فقط لاختبار اللقط التلقائي."
+   "upgrade_notice": "2.8.646: إصلاح الاسترجاع من النسخة السحابية — كان بيرفض نسخ Google Drive كأنها تالفة لأن صيغة النسخ الحديثة (chunks-v2) مش مستند JSON واحد. وبقى اسم الملف على درايف بنفس امتداد الملف المحلي.",
+   "changelog": "2.8.646: includes/drive.php — rukn_drive_restore بيستخدم rukn_backup_stream_is/rukn_backup_stream_restore زي الاسترجاع المحلي بالظبط بدل rukn_backup_parse، ونسخة الأمان بتتاخد قبلها. وrukn_drive_backup_now بيرفع الملف بنفس اسمه المحلي بدل اسم .json مضلل."
   },
   "license": {
    "version": "1.0.99",
