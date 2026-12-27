@@ -1,17 +1,17 @@
 {
  "schema": 3,
- "generated_at": "2026-12-27T14:11:00Z",
+ "generated_at": "2026-12-27T14:21:00Z",
  "builds": {
   "system": {
-   "version": "2.8.699",
-   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.699-6be41771.zip",
-   "sha256": "6be41771bf5043bb5bbd3d09746b51a5586cf9d89f066b473a70119d0a91d12a",
-   "size": 5528889,
+   "version": "2.8.700",
+   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.700-d77e9cd0.zip",
+   "sha256": "d77e9cd09df5b41ec1adb06028fd6febbff74f26c0588651d680d161f2681f59",
+   "size": 5528948,
    "requires": "6.4",
    "requires_php": "7.4",
    "released_at": "2026-12-27",
-   "upgrade_notice": "2.8.699: العروض المحفوظة ومعاينات الشهادات والشات في الداكن.",
-   "changelog": "2.8.699: rk-sv-btn, rkc-thumb, rk-chat-box/composer."
+   "upgrade_notice": "2.8.700: نصوص الجداول ومعاينات الشهادات في الداكن.",
+   "changelog": "2.8.700: th/td children + rkc-* previews."
   },
   "license": {
    "version": "1.1.0",
