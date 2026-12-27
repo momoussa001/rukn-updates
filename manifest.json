@@ -1,17 +1,17 @@
 {
  "schema": 3,
- "generated_at": "2026-12-27T09:35:00Z",
+ "generated_at": "2026-12-27T09:38:00Z",
  "builds": {
   "system": {
-   "version": "2.8.663",
-   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.663-4b8b6266.zip",
-   "sha256": "4b8b62666a6050df091eb8e05988d18b26c8f7fdd76d60ae6eca9403b8a5d972",
-   "size": 5523168,
+   "version": "2.8.664",
+   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.664-4c165245.zip",
+   "sha256": "4c165245f2d939100045ebf8ce1cafdb5e6df5425729390931bb040ea0ba9343",
+   "size": 5523367,
    "requires": "6.4",
    "requires_php": "7.4",
    "released_at": "2026-12-27",
-   "upgrade_notice": "2.8.663: القائمة الجانبية بقت مقروءة في الوضع الداكن (كانت 1.48:1).",
-   "changelog": "2.8.663: assets/rukn-bundle.css — ألوان .nx-rail في [data-theme=dark]."
+   "upgrade_notice": "2.8.664: تصحيح — القائمة الجانبية في الوضع الداكن خلفية غامقة ونص فاتح.",
+   "changelog": "2.8.664: assets/rukn-bundle.css — خلفية .nx-rail في [data-theme=dark] + ألوان النص والنشط."
   },
   "license": {
    "version": "1.1.0",
