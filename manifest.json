@@ -1,17 +1,17 @@
 {
  "schema": 3,
- "generated_at": "2026-12-27T11:59:00Z",
+ "generated_at": "2026-12-27T12:05:00Z",
  "builds": {
   "system": {
-   "version": "2.8.682",
-   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.682-0814acda.zip",
-   "sha256": "0814acda30c0b268effdac2059d85ff64b5a938211d37c1dd324d1e716268974",
-   "size": 5527697,
+   "version": "2.8.683",
+   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.683-6a7ca930.zip",
+   "sha256": "6a7ca9309220f3f6c72645f1e43410ff7a83e75f70a8ae9745d2fbf648561b77",
+   "size": 5527820,
    "requires": "6.4",
    "requires_php": "7.4",
    "released_at": "2026-12-27",
-   "upgrade_notice": "2.8.682: تباين الوضع الداكن بمعايير WCAG AA.",
-   "changelog": "2.8.682: طبقة داكنة حاكمة على ألوان ds3.css الفاتحة."
+   "upgrade_notice": "2.8.683: تباين الوضع الداكن — الأسطح البيضاء المتبقية.",
+   "changelog": "2.8.683: nx-bar/nx-seg/nx-viewbtn/rk-nav-item/alerts + utilities بقت غامقة."
   },
   "license": {
    "version": "1.1.0",
