@@ -1,17 +1,17 @@
 {
  "schema": 3,
- "generated_at": "2026-12-27T07:51:37Z",
+ "generated_at": "2026-12-27T07:52:50Z",
  "builds": {
   "system": {
-   "version": "2.8.647",
-   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.647-f69ac8b2.zip",
-   "sha256": "f69ac8b2dacdd6c937cda92670fff1e10c4b1f1ce6e2117b751f8aa6f019a0b9",
-   "size": 5513792,
+   "version": "2.8.648",
+   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.648-b7f62794.zip",
+   "sha256": "b7f6279439f6cb0b77abe1b15958995890ea3669fb11fbeb609e8664dbd6afed",
+   "size": 5514105,
    "requires": "6.4",
    "requires_php": "7.4",
    "released_at": "2026-12-27",
-   "upgrade_notice": "2.8.647: تحديث البلاجن بقى ينشئ الجداول الناقصة تلقائيًا. قبل كده، أي موقع اتحدّث برفع زيب من غير إعادة تفعيل كان بيفضل ناقص جداول الإصدارات الجديدة، ووحدات كاملة كانت بتفشل.",
-   "changelog": "2.8.647: includes/upgrade.php — دالة rukn_ensure_tables() بتنادي كل دوال إنشاء الجداول (create_tables/phase2/account/send/rt) بعد أي ترقية، عشان رفع زيب بلاجن ما بيمرش على register_activation_hook فالجداول الجديدة كانت بتفضل ناقصة."
+   "upgrade_notice": "2.8.648: إصلاح فهرس قديم (task_project) كان متزرع غلط على جدول الأعضاء وبيمنع إضافة أي عضو جديد على المواقع القديمة.",
+   "changelog": "2.8.648: includes/upgrade.php — rukn_ensure_tables() بتشيل الفهرس القديم task_project من جدول الأعضاء لو موجود، وبتسجله في السجل."
   },
   "license": {
    "version": "1.1.0",
