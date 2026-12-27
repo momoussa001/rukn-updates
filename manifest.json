@@ -1,17 +1,17 @@
 {
  "schema": 3,
- "generated_at": "2026-12-27T12:23:00Z",
+ "generated_at": "2026-12-27T12:30:00Z",
  "builds": {
   "system": {
-   "version": "2.8.685",
-   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.685-46d1af66.zip",
-   "sha256": "46d1af66444c584a8cc9eeeea8e978d25ce00c3ded3843aa605df6b82d5fce73",
-   "size": 5528054,
+   "version": "2.8.686",
+   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.686-d85f8695.zip",
+   "sha256": "d85f8695d65eade0afa3cd8ded88544f1261f3ca9778f0e6f075b53628d0f847",
+   "size": 5528164,
    "requires": "6.4",
    "requires_php": "7.4",
    "released_at": "2026-12-27",
-   "upgrade_notice": "2.8.685: تباين أزرار وعناصر القائمة النشطة في الداكن.",
-   "changelog": "2.8.685: specificity أعلى من tokens2 (rk-nav-item.on, nx-btn.solid, borders)."
+   "upgrade_notice": "2.8.686: حدود أزرار وحقول الوضع الفاتح 3:1.",
+   "changelog": "2.8.686: border-color #6f7f96 لعناصر التحكم في الفاتح."
   },
   "license": {
    "version": "1.1.0",
