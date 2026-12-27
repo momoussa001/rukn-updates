@@ -1,17 +1,17 @@
 {
  "schema": 3,
- "generated_at": "2026-12-27T08:17:00Z",
+ "generated_at": "2026-12-27T08:29:00Z",
  "builds": {
   "system": {
-   "version": "2.8.650",
-   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.650-efdb3742.zip",
-   "sha256": "efdb37420f5a56d7ee9c4cf7481e8a03e62fa8fc7431718001779f626ac7a266",
-   "size": 5515620,
+   "version": "2.8.651",
+   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.651-378c2f7a.zip",
+   "sha256": "378c2f7acbd2f5a58c8c8e577057e9fb329435da39fc4c2d1548933a70d1f89d",
+   "size": 5516468,
    "requires": "6.4",
    "requires_php": "7.4",
    "released_at": "2026-12-27",
-   "upgrade_notice": "2.8.650: دردشة الفريق كانت ميتة بصمت (خطأ في سكربت الشاشة بيمنع زرار الإرسال والتحديث التلقائي)، واتصلح + أي فشل بقى يظهر برسالة واضحة.",
-   "changelog": "2.8.650: screens/chat.php — إصلاح خطأ صياغة كان بيوقف سكربت الدردشة كله؛ إعادة المحاولة برمز جديد عند أي فشل؛ تنبيه ظاهر لأي خطأ JS؛ واستبدال spread غير آمن بكتابة متوافقة مع الضغط الآلي."
+   "upgrade_notice": "2.8.651: إصلاح جذري — التنظيف النصي للشاشات كان بيحوّل أي نقطتين متتاليتين لنقطة واحدة في الـHTML كله، فكان بيكسر أي سكربت جوه الصفحة فيه spread (دردشة الفريق مثلًا) ويموّته بصمت. بقى التنظيف بيتخطى script/style/textarea/pre/code.",
+   "changelog": "2.8.651: includes/text-clean.php — دالة rukn_text_clean_html() جديدة تطبّق التنظيف على النص الظاهر فقط وتتخطى بلوكات السكربت والأنماط والنصوص المحفوظة."
   },
   "license": {
    "version": "1.1.0",
