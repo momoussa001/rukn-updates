@@ -1,17 +1,17 @@
 {
  "schema": 3,
- "generated_at": "2026-12-27T09:17:00Z",
+ "generated_at": "2026-12-27T09:23:00Z",
  "builds": {
   "system": {
-   "version": "2.8.658",
-   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.658-1407caa2.zip",
-   "sha256": "1407caa2faef936304cbe0a632eb0a3a55d4841176cf3003bee42b5db8e13e0e",
-   "size": 5521970,
+   "version": "2.8.659",
+   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.659-d4a8e050.zip",
+   "sha256": "d4a8e050a3018674406a4ac37f4fe3b4063871dab2c0ca5102e041b7563364ed",
+   "size": 5522018,
    "requires": "6.4",
    "requires_php": "7.4",
    "released_at": "2026-12-27",
-   "upgrade_notice": "2.8.658: نفس كود 2.8.657 — إصدار اختبار لدورة التحديث التلقائي.",
-   "changelog": "2.8.658: مطابق لـ2.8.657 (مفتاح التحديث التلقائي + مسح كاش الفحص اليدوي + كاش مانيفست ساعة)."
+   "upgrade_notice": "2.8.659: مطابق لـ2.8.658 — إصدار اختبار للتحديث التلقائي.",
+   "changelog": "2.8.659: نفس كود 2.8.658 بالحرف."
   },
   "license": {
    "version": "1.1.0",
