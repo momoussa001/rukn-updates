@@ -1,17 +1,17 @@
 {
  "schema": 3,
- "generated_at": "2026-12-27T12:05:00Z",
+ "generated_at": "2026-12-27T12:16:00Z",
  "builds": {
   "system": {
-   "version": "2.8.683",
-   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.683-6a7ca930.zip",
-   "sha256": "6a7ca9309220f3f6c72645f1e43410ff7a83e75f70a8ae9745d2fbf648561b77",
-   "size": 5527820,
+   "version": "2.8.684",
+   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.684-e6677767.zip",
+   "sha256": "e6677767cb364307390aa33792446fd96f755eb4a16a2882a0ec2ebee24ea2a2",
+   "size": 5527946,
    "requires": "6.4",
    "requires_php": "7.4",
    "released_at": "2026-12-27",
-   "upgrade_notice": "2.8.683: تباين الوضع الداكن — الأسطح البيضاء المتبقية.",
-   "changelog": "2.8.683: nx-bar/nx-seg/nx-viewbtn/rk-nav-item/alerts + utilities بقت غامقة."
+   "upgrade_notice": "2.8.684: تباين نصوص الأزرار والشارات في الداكن.",
+   "changelog": "2.8.684: rk-nav-item/rk-quick/nx-btn.line children + chat/badges."
   },
   "license": {
    "version": "1.1.0",
