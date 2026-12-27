@@ -1,17 +1,17 @@
 {
  "schema": 3,
- "generated_at": "2026-12-27T09:29:00Z",
+ "generated_at": "2026-12-27T09:32:00Z",
  "builds": {
   "system": {
-   "version": "2.8.661",
-   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.661-18bb31fe.zip",
-   "sha256": "18bb31feffb8865b52055d9b6f32d12e05a180bc5ca327a901570064acb10e57",
-   "size": 5522695,
+   "version": "2.8.662",
+   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.662-92b306a7.zip",
+   "sha256": "92b306a7b1a0877a6aa2c970f5880dafc85fbe04b5efc7fa071d5f520ecbf499",
+   "size": 5522966,
    "requires": "6.4",
    "requires_php": "7.4",
    "released_at": "2026-12-27",
-   "upgrade_notice": "2.8.661: استكمال إصلاح الوضع الداكن في شاشة الترخيص.",
-   "changelog": "2.8.661: assets/rukn-bundle.css — قواعد .nx-app[data-theme=dark] لعناصر شاشة الترخيص."
+   "upgrade_notice": "2.8.662: شارات الحالة وأزرار الهيدر بقت مقروءة في الوضع الداكن.",
+   "changelog": "2.8.662: assets/rukn-bundle.css — rkx-pill (ok/bad/wait) وnx-more بألوان داكنة مقروءة."
   },
   "license": {
    "version": "1.1.0",
