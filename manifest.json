@@ -1,17 +1,17 @@
 {
  "schema": 3,
- "generated_at": "2026-12-27T12:39:00Z",
+ "generated_at": "2026-12-27T12:40:00Z",
  "builds": {
   "system": {
-   "version": "2.8.687",
-   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.687-4e7aef5e.zip",
-   "sha256": "4e7aef5ea99b59a5ea7522a93e1490a8bf43c3ee7f75db0625724570bf4cdf20",
-   "size": 5528255,
+   "version": "2.8.688",
+   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.688-ca8a34d9.zip",
+   "sha256": "ca8a34d94016bed067713b62ecb51bef833b902126336634545fd6d035d3e8db",
+   "size": 5528213,
    "requires": "6.4",
    "requires_php": "7.4",
    "released_at": "2026-12-27",
-   "upgrade_notice": "2.8.687: حدود الحقول في الفاتح 3:1.",
-   "changelog": "2.8.687: html body .nx-app:not([data-theme=dark]) input/.nx-seg border #6f7f96."
+   "upgrade_notice": "2.8.688: حدود الحقول في الفاتح 3:1 — من المصدر.",
+   "changelog": "2.8.688: تغيير #cbd5e1 إلى #6f7f96 في قواعد حدود عناصر التحكم نفسها (bundle + ds3 + tokens)."
   },
   "license": {
    "version": "1.1.0",
