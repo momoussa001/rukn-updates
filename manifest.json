@@ -1,17 +1,17 @@
 {
  "schema": 3,
- "generated_at": "2026-12-27T08:56:00Z",
+ "generated_at": "2026-12-27T09:14:00Z",
  "builds": {
   "system": {
-   "version": "2.8.656",
-   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.656-19a3ff59.zip",
-   "sha256": "19a3ff594d7cd9dbde3e209dbd4818c3e82fbbc6e9ef0e332a3d187bc402acd3",
-   "size": 5520118,
+   "version": "2.8.657",
+   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.657-fc6de013.zip",
+   "sha256": "fc6de0136233b6a74968f60288bb1400e6612701ef4f92037ef5e14cc6b75fe8",
+   "size": 5521880,
    "requires": "6.4",
    "requires_php": "7.4",
    "released_at": "2026-12-27",
-   "upgrade_notice": "2.8.656: المُرسِل المضبوط بقى بيتطبّق على كل رسائل الموقع — إرسال الشهادات والإشعارات بقى بيوصل فعلًا بدل ما مزوّد البريد يرفضه.",
-   "changelog": "2.8.656: includes/sending.php — فلترا wp_mail_from و wp_mail_from_name بيستخدموا «بريد المُرسِل» و«اسم المُرسِل» من شاشة الإرسال."
+   "upgrade_notice": "2.8.657: مفتاح «تحديث تلقائي» في شاشة الترخيص (مقفول افتراضيًا) — العميل بيشوف إشعار بس، ولو فتحه ووردبريس يثبّت لوحده. والفحص اليدوي بقى يحدّث شاشة الإضافات فورًا.",
+   "changelog": "2.8.657: includes/updater.php — rukn_auto_update_apply()/rukn_auto_update_is_on() بيسجلوا البلاجن في auto_update_plugins؛ «افحص الآن» بيمسح update_plugins transient؛ كاش المانيفست بقى ساعة بدل 6."
   },
   "license": {
    "version": "1.1.0",
