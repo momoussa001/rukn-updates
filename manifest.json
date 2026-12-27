@@ -1,17 +1,17 @@
 {
  "schema": 3,
- "generated_at": "2026-12-27T14:54:00Z",
+ "generated_at": "2026-12-27T15:02:00Z",
  "builds": {
   "system": {
-   "version": "2.8.703",
-   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.703-4ffff235.zip",
-   "sha256": "4ffff235af9a767311f167334d0de368c13c5a3e76741e4dcb6ceae66d75a7e7",
-   "size": 5529190,
+   "version": "2.8.704",
+   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.704-42c8a34d.zip",
+   "sha256": "42c8a34d9660383af50c309afe428e1e94343feac66a8a408157f3b62fd35d98",
+   "size": 5529237,
    "requires": "6.4",
    "requires_php": "7.4",
    "released_at": "2026-12-27",
-   "upgrade_notice": "2.8.703: ألواح المسح والاختبارات في الداكن.",
-   "changelog": "2.8.703: rkscan/rk-exam/rk-cert boxes dark."
+   "upgrade_notice": "2.8.704: ألواح المسح بتخصيص أعلى.",
+   "changelog": "2.8.704: #wpbody-content prefix."
   },
   "license": {
    "version": "1.1.0",
