@@ -1,17 +1,17 @@
 {
  "schema": 3,
- "generated_at": "2026-12-27T14:47:00Z",
+ "generated_at": "2026-12-27T14:54:00Z",
  "builds": {
   "system": {
-   "version": "2.8.702",
-   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.702-f0e38d16.zip",
-   "sha256": "f0e38d16500a5ac7c5269fc81dd8ce9af527f6264ad6948c48c280d590a4d90a",
-   "size": 5529118,
+   "version": "2.8.703",
+   "download_url": "https://momoussa001.github.io/rukn-updates/rukn-2.8.703-4ffff235.zip",
+   "sha256": "4ffff235af9a767311f167334d0de368c13c5a3e76741e4dcb6ceae66d75a7e7",
+   "size": 5529190,
    "requires": "6.4",
    "requires_php": "7.4",
    "released_at": "2026-12-27",
-   "upgrade_notice": "2.8.702: النص الثانوي في الداكن.",
-   "changelog": "2.8.702: tokens2 dark --rk-ink-2 #c3cfe3."
+   "upgrade_notice": "2.8.703: ألواح المسح والاختبارات في الداكن.",
+   "changelog": "2.8.703: rkscan/rk-exam/rk-cert boxes dark."
   },
   "license": {
    "version": "1.1.0",
